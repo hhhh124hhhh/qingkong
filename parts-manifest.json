@@ -1,0 +1,210 @@
+{
+  "project": "qingkong",
+  "scene": "《清空》V0.1 —— 一间 5.4m × 4.5m × 2.86m 的老公寓卧室（北窗、南门、西衣柜），遗物整理师的第一人称整理现场",
+  "modelingMode": "hybrid",
+  "engine": "three@0.187.0 + vite@8.4.0（纯浏览器，无外部资源下载，除一件 V2Fun 网格）",
+  "skill": "v2fun-ai-3d 1.0.0 (bundled runtime, cn server)",
+  "creditSpend": {
+    "balance_before": 53.0,
+    "authorized_new_tasks": 1,
+    "stage_limits": {
+      "images": 0,
+      "meshes": 1
+    },
+    "unit_price_snapshot": "cn 公示价：mesh pro + with_texture + pbr_texture + hd_texture = 47 积分/次（2026-12-01 由 doc.v2fun.art/zh/pricing 取得，并经上一轮 100.0 -> 53.0 实测校验）",
+    "authorization_source": "用户 2026-12-01《清空》V0.1 任务书：「使用 V2Fun 官方 Skill 与 Three.js 完成自主开发」「在授权的 API 积分与资源预算内自主完成生产」「V2Fun 生成资产应实际参与游戏，不得仅作为装饰或展示」"
+  },
+  "aiGeneration": {
+    "multiviewPreparation": "deviation-recorded",
+    "multiviewNote": "官方 ai-generation.md:7 要求单视图输入先提交恰好一次 V2Fun image-edit（gpt-image-2, 1280x720）生成 front/side/rear 三联图。本账户余额 53 积分，而 gpt-image-2 单次 10 积分会使 47 积分的 mesh 无法提交（53-10=43<47）。因此三联预备改由本地 ImageGen 生成并如实记录来源，V 记为 0，不谎报为 V2Fun 图像产物。付费额度全部保留给唯一真正需要 V2Fun 的环节：带纹理网格生成。",
+    "referenceProvenanceFile": "references/provenance.json",
+    "implementedExecutor": "scripts/v2fun_generate.py 单图 mesh 路径（未自行扩展 image-edit / multiview 提交器）"
+  },
+  "parts": [
+    {
+      "id": "room-shell",
+      "name": "房间外壳（地板/四面墙/天花/踢脚线/墙裙）",
+      "quantity": 1,
+      "route": "assistant_geometry",
+      "routeReason": "规则盒体与开洞，程序化可参数化复用，AI 生成反而不可控",
+      "geometryMethod": "PlaneGeometry/BoxGeometry 分段 + 程序化 CanvasTexture（木地板拼缝、石灰墙霉斑与补漆）",
+      "referenceFiles": [
+        "assembly/src/world/room.js"
+      ],
+      "sourceModel": null,
+      "buildSource": "assembly/src/world/room.js",
+      "status": "built-verified"
+    },
+    {
+      "id": "window-curtain",
+      "name": "木框玻璃窗 + 窗帘 + 晾衣绳",
+      "quantity": 1,
+      "route": "assistant_geometry",
+      "routeReason": "框体回转体与布料褶皱，程序化成本更低",
+      "geometryMethod": "BoxGeometry 窗框 + 玻璃材质 + 正弦位移平面布（窗帘）",
+      "referenceFiles": [
+        "assembly/src/world/room.js"
+      ],
+      "sourceModel": null,
+      "buildSource": "assembly/src/world/room.js",
+      "status": "built-verified"
+    },
+    {
+      "id": "door",
+      "name": "房门（合页门 + 球形把手 + 门框）",
+      "quantity": 1,
+      "route": "assistant_geometry",
+      "routeReason": "规则板件 + 回转把手",
+      "geometryMethod": "BoxGeometry 门板 + CylinderGeometry/LatheGeometry 把手，Pivot 组旋转",
+      "referenceFiles": [
+        "assembly/src/world/room.js"
+      ],
+      "sourceModel": null,
+      "buildSource": "assembly/src/world/room.js",
+      "status": "built-verified（含门外走廊布景）"
+    },
+    {
+      "id": "furniture-wood",
+      "name": "木制家具族（床架/衣柜/五斗橱/写字台/木椅/书架/床头柜）",
+      "quantity": 7,
+      "route": "assistant_geometry",
+      "routeReason": "榫卯板件体系，尺寸必须与房间/抽屉/物品精确配合，AI 网格无法保证接口",
+      "geometryMethod": "参数化板件工厂（Box + 倒角）+ 抽屉/柜门 Pivot + 程序化木纹贴图",
+      "referenceFiles": [
+        "assembly/src/world/furniture.js"
+      ],
+      "sourceModel": null,
+      "buildSource": "assembly/src/world/furniture.js",
+      "status": "built-verified（8 件，3 件可推开）"
+    },
+    {
+      "id": "sorting-box",
+      "name": "分类纸箱（保留/捐赠/回收/废弃）",
+      "quantity": 4,
+      "route": "assistant_geometry",
+      "routeReason": "同一几何体换标签，实例化最经济",
+      "geometryMethod": "ExtrudeGeometry 折盖盒体 + 每箱独立 CanvasTexture 标签",
+      "referenceFiles": [
+        "assembly/src/game/sorting.js"
+      ],
+      "sourceModel": null,
+      "buildSource": "assembly/src/game/sorting.js",
+      "status": "built-verified（4 只，装箱计数驱动门控）"
+    },
+    {
+      "id": "cloth-tiger",
+      "name": "旧布老虎（女儿童年遗物，木匣内最后一件，可拿取/翻面检查）",
+      "quantity": 1,
+      "route": "v2fun_ai3d",
+      "routeReason": "软质布艺塌陷形态、手缝褶皱与补丁、非回转有机形态——程序化几何最假的一类；官方路由表把复杂褶皱与雕塑细节归 ai3d",
+      "geometryMethod": "V2Fun pro 单图生成带纹理网格（with_texture/pbr_texture/hd_texture 全开）",
+      "referenceFiles": [
+        "references/cloth-tiger-front.png"
+      ],
+      "referenceApproved": true,
+      "sourceModel": "source-models\\cloth-tiger.glb",
+      "buildSource": null,
+      "status": "in-game（挂在木匣内，需黄铜钥匙开匣；hero 件，可翻看/装箱）"
+    },
+    {
+      "id": "relics-lathe",
+      "name": "回转体旧物（搪瓷缸/茶杯/暖水瓶/药瓶/墨水瓶/花瓶/油灯/顶针/卷尺）",
+      "quantity": 9,
+      "route": "assistant_geometry",
+      "routeReason": "回转截面明确，LatheGeometry 精确且可参数化换色/换磨损",
+      "geometryMethod": "LatheGeometry + TorusGeometry 口沿 + 程序化磨损贴图",
+      "referenceFiles": [
+        "assembly/src/world/items.js"
+      ],
+      "sourceModel": null,
+      "buildSource": "assembly/src/world/items.js",
+      "status": "built-verified"
+    },
+    {
+      "id": "relics-boxed",
+      "name": "方件旧物（书/相册/信纸/奖状/铁盒/木匣/收音机/鞋盒/针线笸箩）",
+      "quantity": 12,
+      "route": "assistant_geometry",
+      "routeReason": "板件与盒体，接口尺寸需与抽屉/柜内空间精确配合",
+      "geometryMethod": "BoxGeometry 分组 + ExtrudeGeometry 封面弧度 + 程序化纸面/铁锈贴图",
+      "referenceFiles": [
+        "assembly/src/world/items.js"
+      ],
+      "sourceModel": null,
+      "buildSource": "assembly/src/world/items.js",
+      "status": "built-verified"
+    },
+    {
+      "id": "relics-detail",
+      "name": "精密小件（老花镜/机械手表/钥匙/剪刀/印章/梳子/钢笔/怀表链/顶针）",
+      "quantity": 9,
+      "route": "assistant_geometry",
+      "routeReason": "细杆、薄环、精确孔位是 Three.js 强项（modeling-routes.md:34 明确 Three.js 可做精确孔与细杆）",
+      "geometryMethod": "TorusGeometry 镜圈 + CylinderGeometry 镜腿 + 金属材质 + 玻璃镜片",
+      "referenceFiles": [
+        "assembly/src/world/items.js"
+      ],
+      "sourceModel": null,
+      "buildSource": "assembly/src/world/items.js",
+      "status": "built-verified"
+    },
+    {
+      "id": "relics-textile",
+      "name": "织物旧物（毛衣/毛巾/改小校服/被褥枕头/布袋）",
+      "quantity": 6,
+      "route": "assistant_geometry",
+      "routeReason": "褶皱用位移贴图 + 圆角盒近似，独立游戏质感可接受",
+      "geometryMethod": "噪声位移平面/圆角盒 + 针织法线贴图",
+      "referenceFiles": [
+        "assembly/src/world/items.js"
+      ],
+      "sourceModel": null,
+      "buildSource": "assembly/src/world/items.js",
+      "status": "built-verified"
+    },
+    {
+      "id": "hands",
+      "name": "玩家双手与前臂（第一人称，常驻画面）",
+      "quantity": 2,
+      "route": "assistant_geometry",
+      "routeReason": "需要逐指弯曲角度的可驱动姿态（握持/托举/推拉/开门），AI 静态网格无法提供手指关节控制；官方 modeling-routes.md:24 允许用户接受简化风格时用程序化",
+      "geometryMethod": "掌部 ExtrudeGeometry + 指节 CapsuleGeometry 三段链 + 袖口 LatheGeometry，左右手镜像几何时翻转索引绕序",
+      "referenceFiles": [
+        "assembly/src/player/hands.js"
+      ],
+      "sourceModel": null,
+      "buildSource": "assembly/src/player/hands.js",
+      "status": "built-verified（伸手 IK + 9 套指节姿态）"
+    },
+    {
+      "id": "wall-traces",
+      "name": "隐藏空间痕迹（衣柜后身高线/家具压出的干净轮廓/墙上钉孔）",
+      "quantity": 3,
+      "route": "assistant_geometry",
+      "routeReason": "平面 decals 与墙面上的浅浮雕，只有程序化能精确对齐家具位置",
+      "geometryMethod": "CanvasTexture decal + 与家具位移联动的可见性",
+      "referenceFiles": [
+        "assembly/src/game/furnitureMove.js"
+      ],
+      "sourceModel": null,
+      "buildSource": "assembly/src/game/furnitureMove.js",
+      "status": "built-verified（身高线随推开衣柜淡入；挂钟/奖状在墙面）"
+    }
+  ],
+  "verification": {
+    "suite": "scripts/verify.mjs 12 项",
+    "result": "12 passed / 0 failed（两个玩法 bug 修完后重跑，2026-12-02 12:34）",
+    "navAudit": "scripts/nav.mjs：40/40 遗物可达、4/4 分类箱站可达、地面可行走 42%",
+    "playthrough": "reports/playthrough.json 与 reports/play-gate5.log：40/40 装箱、3 件家具推开、11 条记忆、结局 finished",
+    "video": "evidence/video/qingkong-full-playthrough.webm|.mp4（1022s 一镜到底，含 40/40 与关灯带门）、qingkong-showcase.mp4（87.8s 交付切片）、qingkong-showcase-single-take.webm|.mp4（88.4/87.2s 不剪辑单条）",
+    "sceneExport": "exports/qingkong-room.glb（144.1MB / 381 网格 / 511,464 面）+ qingkong-room-empty.glb（35.6MB / 203 / 3,714）",
+    "evidence": "evidence/screens（12 张）、evidence/video、reports/"
+  },
+  "budget": {
+    "balance_before": 53.0,
+    "spent": 47.0,
+    "balance_after": 6.0,
+    "new_tasks_this_version": 1,
+    "cap": 1
+  }
+}

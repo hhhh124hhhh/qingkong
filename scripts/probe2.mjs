@@ -1,0 +1,45 @@
+import { chromium } from 'playwright';
+import { startDev } from './serve.mjs';
+const dev = startDev({ quiet: true }); await dev.ready;
+const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=default', '--enable-unsafe-swiftshader'] });
+const page = await b.newPage({ viewport: { width: 1280, height: 720 } });
+page.on('pageerror', (e) => console.log('[pageerror]', String(e.stack || e).slice(0, 300)));
+await page.goto(dev.url);
+await page.waitForFunction('window.__qingkong && window.__qingkong.ready');
+await page.click('#start'); await page.waitForTimeout(900);
+const r = await page.evaluate(async () => {
+  const G = window.__qingkong, g = G.game, ap = G.autopilot, T = G.THREE;
+  const F = (n) => +Number(n).toFixed(2);
+  const out = {};
+  const mug = g.items.find((i) => i.kind === 'mug');
+  out.t1 = await ap.take(mug.id, { inspectSec: 0.4 });
+  out.t2 = await ap.pack(mug.id, { boxIndex: 0 });
+  const dr = g.furniture.desk.containers[0];
+  out.t3 = await ap.openContainerBy(dr);
+  const inside = (dr.contents || []).filter((i) => i.group.visible);
+  out.t4 = inside.length ? await ap.take(inside[0].id, { inspectSec: 0.4 }) : 'empty';
+  out.heldBefore = g.carry.held && g.carry.held.item.id;
+  await ap.tap('KeyF'); await ap.frames(40);
+  out.heldAfter = g.carry.held && g.carry.held.item.id;
+  out.posAfterDrop = [F(ap.p.pos.x), F(ap.p.pos.z)];
+  g.flow.goto(3);
+  const f = g.furniture.wardrobe, d = f.spec.moveDir;
+  const w = f.group.getWorldPosition(new T.Vector3());
+  const grip = new T.Vector3(w.x - d[0] * (f.spec.fw / 2 + 0.03), 1.0, w.z - d[1] * (f.spec.fd / 2 + 0.03));
+  out.grip = [F(grip.x), F(grip.y), F(grip.z)];
+  const cam = g.stage.camera, cw = cam.getWorldPosition(new T.Vector3());
+  const chain = () => { const ray = new T.Raycaster(cw, cam.getWorldDirection(new T.Vector3()), 0, 4); return ray.intersectObjects(g.interact.pickables, true).slice(0, 3).map((h) => { let o = h.object; while (o && !o.userData.target) o = o.parent; return [F(h.distance), o ? o.name : 'none', o && o.userData.target ? o.userData.target.type : '-']; }); };
+  out.tries = [];
+  for (const back of [0.66, 0.86, 1.02]) {
+    const cd = new T.Vector3(grip.x - d[0] * back, 0, grip.z - d[1] * back);
+    if (Math.hypot(cd.x - ap.p.pos.x, cd.z - ap.p.pos.z) > 0.34) await ap.travelTo(cd.x, cd.z, { sec: 9 });
+    await ap.frames(14);
+    await ap.aimAt(grip, { sec: 0.2 });
+    await ap.frames(8);
+    out.tries.push({ back, to: [F(cd.x), F(cd.z)], at: [F(ap.p.pos.x), F(ap.p.pos.z)], free: ap.free(ap.p.pos.x, ap.p.pos.z, 0.02), eye: F(ap.p.eye), focus: g.focus && [g.focus.type, g.focus.ok, F(g.focus.distance || 0)], chain: chain() });
+  }
+  out.res = await ap.dragFurniture('wardrobe', { sec: 10 });
+  return out;
+});
+console.log(JSON.stringify(r, null, 1));
+await b.close(); dev.stop();

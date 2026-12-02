@@ -1,0 +1,912 @@
+{
+  "budget": 30,
+  "items": [
+    {
+      "id": "lamp-oil",
+      "name": "煤油灯",
+      "phase": 1,
+      "took": true,
+      "got": "lamp-oil",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "radio",
+      "name": "电子管收音机",
+      "phase": 1,
+      "took": true,
+      "got": "radio",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "sewing-kit",
+      "name": "针线笸箩",
+      "phase": 1,
+      "took": true,
+      "got": "sewing-kit",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "mug-award",
+      "name": "搪瓷缸",
+      "phase": 1,
+      "took": true,
+      "got": "mug-award",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "album",
+      "name": "相册",
+      "phase": 1,
+      "took": true,
+      "got": "album",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "medal",
+      "name": "奖章",
+      "phase": 1,
+      "took": true,
+      "got": "medal",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "book-tang",
+      "name": "翻开的诗集",
+      "phase": 1,
+      "took": true,
+      "got": "glasses-read",
+      "instead": true,
+      "packed": true,
+      "also": true
+    },
+    {
+      "id": "quilt",
+      "name": "叠好的被褥",
+      "phase": 1,
+      "took": true,
+      "got": "quilt",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "photo-desk",
+      "name": "桌前相框",
+      "phase": 1,
+      "took": true,
+      "got": "photo-desk",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "chair-cover",
+      "name": "盖着布的椅子",
+      "phase": 1,
+      "took": true,
+      "got": "chair-cover",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "shoes-hers",
+      "name": "她的布鞋",
+      "phase": 1,
+      "took": true,
+      "got": "shoes-hers",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "pillbox",
+      "name": "七日药盒",
+      "phase": 1,
+      "took": true,
+      "got": "pillbox",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "pillow-her",
+      "name": "她的枕头",
+      "phase": 1,
+      "took": true,
+      "got": "pillow-her",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "bowl",
+      "name": "一只碗",
+      "phase": 1,
+      "took": true,
+      "got": "bowl",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "glass-water",
+      "name": "半杯水",
+      "phase": 1,
+      "took": true,
+      "got": "glass-water",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "note-today",
+      "name": "今天的字条",
+      "phase": 1,
+      "took": true,
+      "got": "note-today",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "cup-tea",
+      "name": "喝剩的茶",
+      "phase": 1,
+      "took": true,
+      "got": "cup-tea",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "badge-factory",
+      "name": "厂出入证",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "badge-factory",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "thimble",
+      "name": "顶针",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "thimble",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "magnifier",
+      "name": "放大镜",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "magnifier",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "wooden-box",
+      "name": "上锁的木匣",
+      "phase": 2,
+      "deferred": "locked",
+      "took": false,
+      "got": "wooden-box",
+      "instead": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "cabinet",
+          "c",
+          "",
+          true,
+          0.72
+        ],
+        "stand": [
+          -1.59,
+          0.84
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              -0.52,
+              -0.8
+            ],
+            "crouch": false,
+            "want": "写字台抽屉",
+            "tag": "aim",
+            "aim": [
+              -0.52,
+              0.52,
+              -1.66
+            ],
+            "got": "THIS",
+            "d": 1.38,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "hair-lock",
+      "name": "一绺胎发",
+      "phase": 2,
+      "openHost": false,
+      "took": false,
+      "got": "hair-lock",
+      "instead": false,
+      "diag": {
+        "host": "wooden-box",
+        "hostState": {
+          "open": false,
+          "pulled": 0,
+          "swing": 0,
+          "locked": true
+        },
+        "focus": [
+          "item",
+          "",
+          "wooden-box",
+          false,
+          0.99
+        ],
+        "stand": [
+          -1.57,
+          -0.08
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              -1.67,
+              0.42
+            ],
+            "crouch": false,
+            "tag": "aim",
+            "aim": [
+              -2.35,
+              0.21,
+              0.42
+            ],
+            "got": "item:wooden-box",
+            "d": 1.4,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "cloth-tiger",
+      "name": "布老虎",
+      "phase": 2,
+      "openHost": false,
+      "took": false,
+      "got": "cloth-tiger",
+      "instead": false,
+      "diag": {
+        "host": "wooden-box",
+        "hostState": {
+          "open": false,
+          "pulled": 0,
+          "swing": 0,
+          "locked": true
+        },
+        "focus": [
+          "item",
+          "",
+          "wooden-box",
+          false,
+          1.02
+        ],
+        "stand": [
+          -1.48,
+          0.74
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              -1.67,
+              0.42
+            ],
+            "crouch": false,
+            "tag": "aim",
+            "aim": [
+              -2.35,
+              0.21,
+              0.42
+            ],
+            "got": "item:wooden-box",
+            "d": 1.46,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "tape-measure",
+      "name": "软尺",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "tape-measure",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "key-brass",
+      "name": "黄铜钥匙",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "key-brass",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "uniform-small",
+      "name": "改小的校服",
+      "phase": 2,
+      "took": true,
+      "got": "uniform-small",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "qc-notebook",
+      "name": "质检记录本",
+      "phase": 2,
+      "took": true,
+      "got": "qc-notebook",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "shirt-his",
+      "name": "他的衬衫",
+      "phase": 2,
+      "took": true,
+      "got": "shirt-his",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "comb",
+      "name": "梳子",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "comb",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "watch-his",
+      "name": "停住的手表",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "watch-his",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "letters-unsent",
+      "name": "没有寄出的信",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "letters-unsent",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "tickets",
+      "name": "末班车车票",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "note-unfinished",
+      "instead": true,
+      "packed": true,
+      "also": true
+    },
+    {
+      "id": "suitcase",
+      "name": "旧皮箱",
+      "phase": 3,
+      "took": false,
+      "got": "suitcase",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "item",
+          "",
+          "suitcase",
+          false,
+          0.88
+        ],
+        "stand": [
+          -1.65,
+          0.13
+        ],
+        "eye": 1.56,
+        "tries": [
+          {
+            "stand": [
+              -1.67,
+              0.42
+            ],
+            "crouch": false,
+            "tag": "aim",
+            "aim": [
+              -2.35,
+              0.21,
+              0.42
+            ],
+            "got": "item:wooden-box",
+            "d": 1.49,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "certificate",
+      "name": "奖状",
+      "phase": 3,
+      "took": false,
+      "got": "certificate",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "item",
+          "",
+          "certificate",
+          false,
+          0.84
+        ],
+        "stand": [
+          1.37,
+          -1.3
+        ],
+        "eye": 1.56,
+        "tries": [
+          {
+            "stand": [
+              -1.67,
+              0.42
+            ],
+            "crouch": false,
+            "tag": "aim",
+            "aim": [
+              -2.35,
+              0.21,
+              0.42
+            ],
+            "got": "item:wooden-box",
+            "d": 1.49,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "tin-box",
+      "name": "床底饼干盒",
+      "phase": 3,
+      "opened": false,
+      "kids": [
+        {
+          "id": "pliers",
+          "took": false,
+          "packed": false
+        }
+      ],
+      "took": false,
+      "got": "tin-box",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "furniture",
+          "",
+          "",
+          false,
+          1.47
+        ],
+        "stand": [
+          1.13,
+          0.35
+        ],
+        "eye": 1.47,
+        "tries": [
+          {
+            "stand": [
+              1.25,
+              0.42
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.1,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "wall-clock",
+      "name": "停摆的挂钟",
+      "phase": 3,
+      "took": false,
+      "got": "wall-clock",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "item",
+          "",
+          "wall-clock",
+          false,
+          1
+        ],
+        "stand": [
+          -1.72,
+          -0.97
+        ],
+        "eye": 1.56,
+        "tries": [
+          {
+            "stand": [
+              1.25,
+              0.42
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.1,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "pliers",
+      "name": "老虎钳",
+      "phase": 3,
+      "openHost": false,
+      "took": false,
+      "got": "pliers",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": "tin-box",
+        "hostState": {
+          "open": false,
+          "pulled": 0,
+          "swing": 0,
+          "locked": false
+        },
+        "focus": [
+          "item",
+          "",
+          "tin-box",
+          false,
+          0.89
+        ],
+        "stand": [
+          1.98,
+          -0.75
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              1.25,
+              0.42
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.1,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "shoes-his",
+      "name": "他擦亮的皮鞋",
+      "phase": 3,
+      "took": false,
+      "got": "shoes-his",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "furniture",
+          "",
+          "",
+          false,
+          1.53
+        ],
+        "stand": [
+          1.18,
+          1.26
+        ],
+        "eye": 1.47,
+        "tries": [
+          {
+            "stand": [
+              1.25,
+              0.42
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.1,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "drag": "wardrobe",
+      "ok": true,
+      "key": "wardrobe",
+      "moved": 0.62,
+      "recorded": true
+    },
+    {
+      "drag": "desk",
+      "ok": true,
+      "key": "desk",
+      "moved": 0.5,
+      "recorded": true
+    },
+    {
+      "drag": "chair",
+      "ok": true,
+      "key": "chair",
+      "moved": 0.7,
+      "recorded": true
+    },
+    {
+      "id": "suitcase",
+      "retry": 1,
+      "took": true,
+      "got": "suitcase",
+      "packed": true
+    },
+    {
+      "id": "wooden-box",
+      "retry": 1,
+      "opened": true,
+      "kids": [
+        {
+          "id": "cloth-tiger",
+          "took": true,
+          "packed": true
+        },
+        {
+          "id": "tickets",
+          "took": true,
+          "packed": true
+        }
+      ],
+      "took": true,
+      "got": "wooden-box",
+      "packed": true
+    },
+    {
+      "id": "cloth-tiger",
+      "retry": 1,
+      "took": false,
+      "got": "cloth-tiger",
+      "diag": {
+        "host": "wooden-box",
+        "hostState": {
+          "open": true,
+          "pulled": 0,
+          "swing": 0,
+          "locked": true
+        },
+        "focus": null,
+        "stand": [
+          -1.39,
+          -0.21
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              1.25,
+              0.42
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.1,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "tickets",
+      "retry": 1,
+      "took": false,
+      "got": "tickets",
+      "diag": {
+        "host": "wooden-box",
+        "hostState": {
+          "open": true,
+          "pulled": 0,
+          "swing": 0,
+          "locked": true
+        },
+        "focus": null,
+        "stand": [
+          -0.05,
+          -0.66
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              1.25,
+              0.42
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.1,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "shoes-his",
+      "retry": 1,
+      "took": true,
+      "got": "shoes-his",
+      "packed": true
+    },
+    {
+      "id": "tin-box",
+      "retry": 1,
+      "opened": true,
+      "kids": [
+        {
+          "id": "pliers",
+          "took": true,
+          "packed": true
+        }
+      ],
+      "took": true,
+      "got": "tin-box",
+      "packed": true
+    },
+    {
+      "id": "pliers",
+      "retry": 1,
+      "took": false,
+      "got": "pliers",
+      "diag": {
+        "host": "tin-box",
+        "hostState": {
+          "open": true,
+          "pulled": 0,
+          "swing": 0,
+          "locked": false
+        },
+        "focus": null,
+        "stand": [
+          -1.53,
+          -1.63
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              1.33,
+              0.77
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.35,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "certificate",
+      "retry": 1,
+      "took": true,
+      "got": "certificate",
+      "packed": true
+    },
+    {
+      "id": "wall-clock",
+      "retry": 1,
+      "took": true,
+      "got": "wall-clock",
+      "packed": true
+    }
+  ],
+  "finale": {
+    "lampOff": false,
+    "ending": true,
+    "finished": true,
+    "packed": 40
+  },
+  "packed": 40,
+  "total": 40,
+  "phase": 3,
+  "moved": [
+    "wardrobe",
+    "desk",
+    "chair"
+  ],
+  "memories": 11,
+  "finished": true,
+  "lampOff": false,
+  "unpacked": [],
+  "seconds": 998.4,
+  "pageerrors": [
+    "NAVIGATED http://127.0.0.1:5199/"
+  ]
+}

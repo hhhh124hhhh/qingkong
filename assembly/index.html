@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>清空 · V0.1</title>
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="gl"></canvas>
+
+  <div id="ui">
+    <div id="reticle"><i></i></div>
+
+    <div id="hint"><b></b><span></span></div>
+
+    <div id="caption"></div>
+
+    <div id="counter"><span id="counter-num">0</span><em>/</em><span id="counter-total">0</span><small>已整理</small></div>
+
+    <div id="phase-title"><b></b><i></i></div>
+
+    <div id="journal" class="panel">
+      <header>她的一生</header>
+      <div id="journal-axis"></div>
+      <footer>按 J 关闭</footer>
+    </div>
+
+    <div id="fade"></div>
+
+    <div id="boot">
+      <div class="boot-inner">
+        <h1>清空</h1>
+        <p class="sub">你是一名遗物整理师。房间里的东西会越来越少。</p>
+        <p class="keys">
+          <span><kbd>W A S D</kbd> 走动</span><span><kbd>鼠标</kbd> 环视</span>
+          <span><kbd>左键 / E</kbd> 拿取 · 开抽屉 · 放进箱子</span><span><kbd>右键按住</kbd> 在手里翻看</span>
+          <span><kbd>R</kbd> 翻到背面</span><span><kbd>Q</kbd> 就地放下</span>
+          <span><kbd>Shift</kbd> 快走</span><span><kbd>C</kbd> 蹲下</span><span><kbd>J</kbd> 她的一生</span>
+        </p>
+        <button id="start">进入房间</button>
+        <p class="credit">V2Fun AI 3D · Three.js · V0.1</p>
+      </div>
+    </div>
+
+    <div id="endcard">
+      <div class="end-inner">
+        <h2>清空</h2>
+        <p id="end-summary"></p>
+        <button id="restart">再来一次</button>
+      </div>
+    </div>
+
+    <div id="error"></div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

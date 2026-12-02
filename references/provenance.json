@@ -1,0 +1,43 @@
+{
+  "note": "V2Fun 生成链路的可核对凭证。不含任何 API Key，也不含带签名的临时下载 URL（那类地址会泄露 AccessKeyId 且 1 小时即失效）。",
+  "generatedAt": "2026-12-01",
+  "skill": "v2fun-ai-3d 1.0.0（bundled runtime，cn 区，https://api.v2fun.art/api/v1）",
+  "credentialFingerprint": "3d5c26dbbc7df64a6720e5e61796012a8db25ea52f63eeacad87ae1660d2cf62",
+  "parts": [
+    {
+      "id": "cloth-tiger",
+      "displayName": "旧布老虎（周秀兰给女儿陈静缝的那只）",
+      "referenceImage": "references/cloth-tiger-front.png",
+      "referenceGenerator": "本地 ImageGen（非 V2Fun 图像调用），计入 V=0",
+      "referenceSha256": "39760dca92763e85543606fb6a4d1a4703535b3ea07598e2b639ca9699ff65d1",
+      "endpoint": "/3d_models/meshes",
+      "parameters": { "model": "pro", "with_texture": true, "pbr_texture": true, "hd_texture": true, "block": false },
+      "taskUuid": "2fee2465-b598-49b3-9bd4-7758d5190ae7",
+      "createdAt": 1796115485,
+      "completedAt": 1796115708,
+      "durationSeconds": 223,
+      "status": "COMPLETED",
+      "remoteAsset": "models/6214600b-b583-4b97-bcfd-9b6bb81a9edb.glb",
+      "downloadedTo": "source-models/cloth-tiger.glb",
+      "sha256": "1c307e7008f6cf5761480f76e12b60490f23637d00db6f3c0e9cf4b8bae2ee92",
+      "bytes": 48174148,
+      "rawGeometry": { "vertices": 297339, "triangles": 499864, "images": 2, "imageMaxSide": 8192 },
+      "gameReady": {
+        "path": "assembly/public/models/cloth-tiger.glb",
+        "bytes": 17630104,
+        "producedBy": "scripts/prep-tiger.py",
+        "change": "baseColor 8192→2048、第二张贴图→1024，几何保持原样",
+        "triangles": 499864
+      },
+      "credits": 47,
+      "balanceBefore": 53.0,
+      "balanceAfter": 6.0,
+      "inGameRole": "藏在衣柜里那只上锁木匣中；必须先在其他抽屉/台面找到黄铜钥匙才能开匣取出，取出后可拿在手里翻看（脚底补丁上绣着「静」），并作为一件正式遗物装进「留下」箱计入通关进度。"
+    }
+  ],
+  "notUsed": {
+    "v2funImageTasks": 0,
+    "v2funVideoTasks": 0,
+    "reason": "余额不足以同时支付官方文档要求的三联图预备（gpt-image-2 单次 10 积分）与唯一一次网格生成（47 积分）；按任务书「在授权预算内」原则，把额度全部留给网格生成，并如实记录偏离。"
+  }
+}

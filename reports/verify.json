@@ -1,0 +1,173 @@
+{
+  "at": "2026-12-02T04:34:09.783Z",
+  "pass": 12,
+  "fail": 0,
+  "results": [
+    {
+      "name": "boot: 无页面异常",
+      "ok": true,
+      "ms": 1,
+      "detail": {
+        "warnings": 2
+      }
+    },
+    {
+      "name": "内容: 40 件遗物、三幕分布",
+      "ok": true,
+      "ms": 0,
+      "detail": [
+        18,
+        16,
+        6
+      ]
+    },
+    {
+      "name": "场景: 物件位置合法且在房间内",
+      "ok": true,
+      "ms": 0,
+      "detail": {
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "tris": 11952,
+        "calls": 483
+      }
+    },
+    {
+      "name": "渲染: 首帧有效像素",
+      "ok": true,
+      "ms": 378,
+      "detail": 169151
+    },
+    {
+      "name": "交互: 点击开始并进入房间",
+      "ok": true,
+      "ms": 1454,
+      "detail": {
+        "phase": 1,
+        "packed": 0,
+        "total": 40,
+        "remaining": 40,
+        "memories": 0,
+        "held": null,
+        "focus": null,
+        "player": {
+          "x": 1.15,
+          "z": 1.9,
+          "yaw": 3.142
+        },
+        "moved": [],
+        "finished": false,
+        "tiger": true
+      }
+    },
+    {
+      "name": "性能: 稳定帧率",
+      "ok": true,
+      "ms": 3006,
+      "detail": 60.3
+    },
+    {
+      "name": "操作: 走动 + 拿取 + 翻看",
+      "ok": true,
+      "ms": 12267,
+      "detail": {
+        "id": "mug-award",
+        "took": {
+          "ok": true,
+          "id": "mug-award",
+          "wanted": "mug-award",
+          "instead": false
+        },
+        "held": "mug-award"
+      }
+    },
+    {
+      "name": "操作: 放进分类箱并计数",
+      "ok": true,
+      "ms": 3322,
+      "detail": {
+        "id": "mug-award",
+        "packed": 1
+      }
+    },
+    {
+      "name": "操作: 开抽屉取物",
+      "ok": true,
+      "ms": 6769,
+      "detail": {
+        "res": {
+          "ok": true
+        },
+        "opened": true,
+        "inside": 1,
+        "got": {
+          "ok": true,
+          "id": "letters-unsent",
+          "wanted": "letters-unsent",
+          "instead": false
+        },
+        "held": "letters-unsent"
+      }
+    },
+    {
+      "name": "操作: 推动衣柜露出身高线",
+      "ok": true,
+      "ms": 6630,
+      "detail": {
+        "res": {
+          "ok": true,
+          "key": "wardrobe",
+          "moved": 0.62,
+          "recorded": true
+        },
+        "moved": [
+          "wardrobe"
+        ],
+        "chart": true,
+        "opacity": 0.275999999998603
+      }
+    },
+    {
+      "name": "叙事: 节拍与手账被触发",
+      "ok": true,
+      "ms": 4,
+      "detail": {
+        "beats": [
+          "b-wall"
+        ],
+        "captions": true
+      }
+    },
+    {
+      "name": "资产: V2Fun 布老虎已挂载",
+      "ok": true,
+      "ms": 4,
+      "detail": {
+        "ok": true,
+        "size": [
+          0.09781831908947948,
+          0.16310913709365776,
+          0.26
+        ],
+        "source": "v2fun_ai3d"
+      }
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "scene": {
+    "items": 40,
+    "phases": [
+      18,
+      16,
+      6
+    ],
+    "containers": 2,
+    "badPos": [],
+    "outside": [],
+    "tris": 11952,
+    "calls": 483,
+    "textures": 126,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "dupIds": false
+  }
+}

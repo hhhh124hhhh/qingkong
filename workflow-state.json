@@ -1,0 +1,65 @@
+{
+  "project": "qingkong",
+  "title": "《清空》V0.1",
+  "updatedAt": "2026-12-02T12:55:00+08:00",
+  "stage": "V0.1 完成：开发与实机验收通过，交付物齐备，按任务书 STOP 条件停在此处",
+  "engine": "three@0.187.0 + vite@8.4.0，纯浏览器",
+  "entry": {
+    "dev": "npm run dev  (http://127.0.0.1:5199)",
+    "build": "npm run build && npm run preview",
+    "index": "assembly/index.html"
+  },
+  "artifacts": {
+    "source": "assembly/src/**",
+    "aiMeshRaw": { "path": "source-models/cloth-tiger.glb", "bytes": 48174148, "sha256": "1c307e7008f6cf5761480f76e12b60490f23637d00db6f3c0e9cf4b8bae2ee92" },
+    "aiMeshInGame": { "path": "assembly/public/models/cloth-tiger.glb", "bytes": 17630104, "sha256": "b982d8745697a476a3bc38a39a9b19140607c8d702d5ee28cdba983af431063f", "producedBy": "scripts/prep-tiger.py" },
+    "referenceImage": { "path": "references/cloth-tiger-front.png", "bytes": 1632127, "sha256": "39760dca92763e85543606fb6a4d1a4703535b3ea07598e2b639ca9699ff65d1", "generator": "本地 ImageGen（非 V2Fun 图像调用）" },
+    "manifest": "parts-manifest.json",
+    "provenance": "references/provenance.json",
+    "v2funUsage": "reports/v2fun-usage.md",
+    "verification": "reports/verify.json（scripts/verify.mjs，12 项，12 passed / 0 failed，两个玩法 bug 修完后重跑）",
+    "navAudit": "reports/nav.json（scripts/nav.mjs，40/40 可达）",
+    "playthrough": "reports/playthrough.json（scripts/play.mjs）",
+    "screens": "evidence/screens/（01-entry … 12-lampcord，12 张，修复后重拍）",
+    "videoFull": "evidence/video/qingkong-full-playthrough.webm（414.8MB / 1022s / 40-40 装箱 / 含关灯带门）、同名 .mp4（410.5MB / 17:00.6）",
+    "videoShowcase": "evidence/video/qingkong-showcase.mp4（87.8s，交付件：由 full 切片，含真结局，scripts/cut-showcase.mjs）",
+    "videoShowcaseRaw": "evidence/video/qingkong-showcase-single-take.webm|.mp4（88.4/87.2s，完全不剪辑的单条，只收 5 件故不含结局）",
+    "sceneExport": "exports/qingkong-room.glb（144.1MB / 381 网格 / 511,464 面）、qingkong-room-empty.glb（35.6MB / 203 / 3,714），scripts/export-glb.mjs",
+    "knownIssues": "reports/known-issues.md"
+  },
+  "remoteTasks": [
+    {
+      "id": "cloth-tiger",
+      "endpoint": "/3d_models/meshes",
+      "task_uuid": "2fee2465-b598-49b3-9bd4-7758d5190ae7",
+      "parameters": { "model": "pro", "with_texture": true, "pbr_texture": true, "hd_texture": true, "block": false },
+      "started_at": 1796115482,
+      "completed_at": 1796115708,
+      "state": "COMPLETED + downloaded + 已进游戏并参与玩法",
+      "credits": 47,
+      "inputHash": "39760dca92763e85543606fb6a4d1a4703535b3ea07598e2b639ca9699ff65d1",
+      "outputHash": "1c307e7008f6cf5761480f76e12b60490f23637d00db6f3c0e9cf4b8bae2ee92",
+      "paths": { "job": "api-jobs/cloth-tiger.json", "ledger": "api-jobs/budget-ledger.json", "log": "api-jobs/cloth-tiger-generate.log" }
+    }
+  ],
+  "budget": { "balance_before": 53.0, "spent": 47.0, "balance_after": 6.0, "cap_new_tasks": 1, "used_new_tasks": 1, "note": "余额不足以再发起任何一次网格生成；未发生重提或图像调用" },
+  "hygiene": {
+    "env": ".env 含 V2FUN_API_KEY，已确认不出现在源码/报告/日志/聊天中",
+    "signedUrls": "api-jobs/cloth-tiger.json 的两条带签名下载 URL 已由 scripts/redact-jobs.py 洗掉（保留 asset_path/uuid/sha256），未保留未脱敏副本",
+    "scan": "交付目录凭据扫描 0 命中（.js/.mjs/.json/.md/.html/.py 等）"
+  },
+  "pending": [
+    "无待办的开发项。若继续，只在外力要求时做：官方多视图预备（需积分）、家具互阻与容器真体积、配音",
+    "投稿前自行确认平台要的封装格式（当前 webm + mp4 双份齐备）"
+  ],
+  "issues": "见 reports/known-issues.md（18 条，含资产面数、约定式物理、录制帧率、GLB 导出口径、两版 showcase 的差异、预算导致的官方流程偏离）",
+  "nextAction": "停在 V0.1，不自行进入下一版本（任务书 STOP 条件）。后续动作属于参赛流程而非开发：12-08 前提交项目资料表（仓库链接 + 封面），12-05~12-12 可投最佳媒体奖",
+  "scopeGuard": {
+    "oneRoom": true,
+    "oneStory": true,
+    "oneLoop": "进门 → 三幕整理/发现 → 装箱 40 件 → 关灯 → 带上门",
+    "noOpenWorld": true,
+    "noHeavyText": "无对话树；文本仅字幕与手账白描",
+    "otherProjectsTouched": false
+  }
+}

@@ -1,0 +1,6330 @@
+{
+  "mode": "full",
+  "file": "evidence\\video\\qingkong-full-playthrough.webm",
+  "bytes": 414763371,
+  "mb": 414.8,
+  "seconds": 1022,
+  "fps": 30,
+  "bitrate": 3600000,
+  "timeline": [
+    {
+      "t": 2,
+      "packed": 0,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 4,
+      "packed": 0,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 6,
+      "packed": 0,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "lamp-oil",
+      "focus": null
+    },
+    {
+      "t": 8,
+      "packed": 0,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "lamp-oil",
+      "focus": null
+    },
+    {
+      "t": 10.1,
+      "packed": 0,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "lamp-oil",
+      "focus": null
+    },
+    {
+      "t": 12.1,
+      "packed": 1,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 14.1,
+      "packed": 1,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 16.1,
+      "packed": 1,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "radio",
+      "focus": null
+    },
+    {
+      "t": 18.1,
+      "packed": 1,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "radio",
+      "focus": "sort"
+    },
+    {
+      "t": 20.1,
+      "packed": 2,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 22.1,
+      "packed": 2,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 24.1,
+      "packed": 2,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 26.1,
+      "packed": 2,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 28.1,
+      "packed": 2,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "sewing-kit",
+      "focus": null
+    },
+    {
+      "t": 30.1,
+      "packed": 3,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 32.1,
+      "packed": 3,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 34.1,
+      "packed": 3,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 36.1,
+      "packed": 3,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 38.2,
+      "packed": 3,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 40.2,
+      "packed": 3,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "mug-award",
+      "focus": null
+    },
+    {
+      "t": 42.2,
+      "packed": 3,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "mug-award",
+      "focus": null
+    },
+    {
+      "t": 44.2,
+      "packed": 3,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 46.2,
+      "packed": 4,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 48.2,
+      "packed": 4,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 50.2,
+      "packed": 4,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 52.2,
+      "packed": 4,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "album",
+      "focus": null
+    },
+    {
+      "t": 54.3,
+      "packed": 4,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "album",
+      "focus": null
+    },
+    {
+      "t": 56.3,
+      "packed": 4,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "album",
+      "focus": "sort"
+    },
+    {
+      "t": 58.3,
+      "packed": 4,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "album",
+      "focus": "sort"
+    },
+    {
+      "t": 60.3,
+      "packed": 5,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 62.3,
+      "packed": 5,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 64.3,
+      "packed": 5,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "medal",
+      "focus": null
+    },
+    {
+      "t": 66.3,
+      "packed": 5,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "medal",
+      "focus": null
+    },
+    {
+      "t": 68.3,
+      "packed": 5,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "medal",
+      "focus": null
+    },
+    {
+      "t": 70.3,
+      "packed": 5,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "medal",
+      "focus": "sort"
+    },
+    {
+      "t": 72.3,
+      "packed": 6,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 74.3,
+      "packed": 6,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 76.4,
+      "packed": 6,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "glasses-read",
+      "focus": null
+    },
+    {
+      "t": 78.4,
+      "packed": 6,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "glasses-read",
+      "focus": "sort"
+    },
+    {
+      "t": 80.4,
+      "packed": 6,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "glasses-read",
+      "focus": null
+    },
+    {
+      "t": 82.4,
+      "packed": 7,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 84.4,
+      "packed": 7,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 86.4,
+      "packed": 7,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "book-tang",
+      "focus": null
+    },
+    {
+      "t": 88.4,
+      "packed": 7,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "book-tang",
+      "focus": null
+    },
+    {
+      "t": 90.4,
+      "packed": 7,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 92.4,
+      "packed": 8,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 94.4,
+      "packed": 8,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "quilt",
+      "focus": null
+    },
+    {
+      "t": 96.4,
+      "packed": 8,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "quilt",
+      "focus": null
+    },
+    {
+      "t": 98.4,
+      "packed": 8,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "quilt",
+      "focus": null
+    },
+    {
+      "t": 100.5,
+      "packed": 9,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 102.5,
+      "packed": 9,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 104.5,
+      "packed": 9,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "photo-desk",
+      "focus": null
+    },
+    {
+      "t": 106.5,
+      "packed": 9,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "photo-desk",
+      "focus": null
+    },
+    {
+      "t": 108.5,
+      "packed": 10,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 110.5,
+      "packed": 10,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "chair-cover",
+      "focus": null
+    },
+    {
+      "t": 112.5,
+      "packed": 10,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "chair-cover",
+      "focus": null
+    },
+    {
+      "t": 114.5,
+      "packed": 10,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "chair-cover",
+      "focus": null
+    },
+    {
+      "t": 116.5,
+      "packed": 10,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "chair-cover",
+      "focus": null
+    },
+    {
+      "t": 118.5,
+      "packed": 10,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "chair-cover",
+      "focus": null
+    },
+    {
+      "t": 120.5,
+      "packed": 10,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "chair-cover",
+      "focus": null
+    },
+    {
+      "t": 122.5,
+      "packed": 10,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "chair-cover",
+      "focus": null
+    },
+    {
+      "t": 124.5,
+      "packed": 11,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 126.5,
+      "packed": 11,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 128.6,
+      "packed": 11,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 130.6,
+      "packed": 11,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 132.6,
+      "packed": 11,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 134.6,
+      "packed": 11,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "shoes-hers",
+      "focus": null
+    },
+    {
+      "t": 136.6,
+      "packed": 12,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 138.6,
+      "packed": 12,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 140.6,
+      "packed": 12,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 142.6,
+      "packed": 12,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "pillbox",
+      "focus": null
+    },
+    {
+      "t": 144.6,
+      "packed": 12,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 146.6,
+      "packed": 13,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 148.6,
+      "packed": 13,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 150.6,
+      "packed": 13,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "pillow-her",
+      "focus": null
+    },
+    {
+      "t": 152.7,
+      "packed": 13,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "pillow-her",
+      "focus": null
+    },
+    {
+      "t": 154.7,
+      "packed": 13,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "pillow-her",
+      "focus": "sort"
+    },
+    {
+      "t": 156.7,
+      "packed": 14,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 158.7,
+      "packed": 14,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "bowl",
+      "focus": null
+    },
+    {
+      "t": 160.7,
+      "packed": 14,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "bowl",
+      "focus": null
+    },
+    {
+      "t": 162.7,
+      "packed": 14,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "bowl",
+      "focus": null
+    },
+    {
+      "t": 164.7,
+      "packed": 14,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "bowl",
+      "focus": null
+    },
+    {
+      "t": 166.7,
+      "packed": 14,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "bowl",
+      "focus": null
+    },
+    {
+      "t": 168.7,
+      "packed": 14,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "bowl",
+      "focus": null
+    },
+    {
+      "t": 170.7,
+      "packed": 15,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 172.7,
+      "packed": 15,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 174.7,
+      "packed": 15,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "glass-water",
+      "focus": null
+    },
+    {
+      "t": 176.7,
+      "packed": 15,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "glass-water",
+      "focus": null
+    },
+    {
+      "t": 178.7,
+      "packed": 15,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "glass-water",
+      "focus": null
+    },
+    {
+      "t": 180.8,
+      "packed": 16,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 182.8,
+      "packed": 16,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 184.8,
+      "packed": 16,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "note-today",
+      "focus": null
+    },
+    {
+      "t": 186.8,
+      "packed": 17,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 188.8,
+      "packed": 17,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 190.8,
+      "packed": 17,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "cup-tea",
+      "focus": null
+    },
+    {
+      "t": 192.8,
+      "packed": 17,
+      "phase": 1,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 194.8,
+      "packed": 18,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 196.8,
+      "packed": 18,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 198.8,
+      "packed": 18,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "badge-factory",
+      "focus": "drawer"
+    },
+    {
+      "t": 200.9,
+      "packed": 18,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "badge-factory",
+      "focus": null
+    },
+    {
+      "t": 202.9,
+      "packed": 18,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "badge-factory",
+      "focus": null
+    },
+    {
+      "t": 204.9,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 206.9,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 208.9,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 210.9,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 212.9,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 214.9,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 216.9,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 218.9,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 220.9,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 223,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 225,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 227,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "thimble",
+      "focus": "drawer"
+    },
+    {
+      "t": 229,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "thimble",
+      "focus": null
+    },
+    {
+      "t": 231,
+      "packed": 19,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 233,
+      "packed": 20,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 235,
+      "packed": 20,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 237,
+      "packed": 20,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "magnifier",
+      "focus": null
+    },
+    {
+      "t": 239,
+      "packed": 20,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "magnifier",
+      "focus": null
+    },
+    {
+      "t": 241.1,
+      "packed": 20,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "magnifier",
+      "focus": "sort"
+    },
+    {
+      "t": 243.1,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 245.1,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 247.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 249.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 251.1,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 253.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 255.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 257.1,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 259.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 261.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 263.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 265.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 267.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 269.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 271.3,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 273.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 275.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 277.3,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 279.3,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 281.3,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 283.2,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "cabinet"
+    },
+    {
+      "t": 285.3,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 287.3,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 289.3,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 291.4,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 293.4,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 295.4,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 297.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 299.3,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 301.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 303.4,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 305.3,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 307.3,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 309.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 311.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 313.4,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 315.4,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 317.4,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 319.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 321.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 323.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 325.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 327.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 329.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 331.9,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 333.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 335.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 337.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 339.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 341.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 343.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 345.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 347.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 349.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 351.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 353.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 355.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 357.5,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 359.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 361.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 363.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 365.7,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 367.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 369.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 371.8,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 373.7,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 375.6,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 377.7,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 379.7,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 381.7,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 383.7,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 385.7,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "tape-measure",
+      "focus": "drawer"
+    },
+    {
+      "t": 387.7,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "tape-measure",
+      "focus": null
+    },
+    {
+      "t": 389.7,
+      "packed": 21,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "tape-measure",
+      "focus": null
+    },
+    {
+      "t": 391.7,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 393.7,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 395.7,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 397.7,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 399.8,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 401.9,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "key-brass",
+      "focus": null
+    },
+    {
+      "t": 403.9,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "key-brass",
+      "focus": null
+    },
+    {
+      "t": 405.8,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "key-brass",
+      "focus": null
+    },
+    {
+      "t": 407.9,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "key-brass",
+      "focus": null
+    },
+    {
+      "t": 409.9,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "key-brass",
+      "focus": null
+    },
+    {
+      "t": 411.8,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "key-brass",
+      "focus": null
+    },
+    {
+      "t": 413.9,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "key-brass",
+      "focus": null
+    },
+    {
+      "t": 415.8,
+      "packed": 22,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "key-brass",
+      "focus": "drawer"
+    },
+    {
+      "t": 417.8,
+      "packed": 23,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 419.9,
+      "packed": 23,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "uniform-small",
+      "focus": null
+    },
+    {
+      "t": 421.9,
+      "packed": 23,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "uniform-small",
+      "focus": null
+    },
+    {
+      "t": 423.9,
+      "packed": 23,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "uniform-small",
+      "focus": null
+    },
+    {
+      "t": 425.9,
+      "packed": 23,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 427.9,
+      "packed": 24,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 429.9,
+      "packed": 24,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 431.9,
+      "packed": 24,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 433.9,
+      "packed": 24,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 435.9,
+      "packed": 24,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "qc-notebook",
+      "focus": null
+    },
+    {
+      "t": 437.9,
+      "packed": 24,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "qc-notebook",
+      "focus": null
+    },
+    {
+      "t": 439.9,
+      "packed": 25,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 441.9,
+      "packed": 25,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 444,
+      "packed": 25,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "shirt-his",
+      "focus": null
+    },
+    {
+      "t": 445.9,
+      "packed": 25,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "shirt-his",
+      "focus": null
+    },
+    {
+      "t": 447.9,
+      "packed": 25,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "shirt-his",
+      "focus": null
+    },
+    {
+      "t": 450,
+      "packed": 25,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "shirt-his",
+      "focus": null
+    },
+    {
+      "t": 452,
+      "packed": 26,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 454,
+      "packed": 26,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 456,
+      "packed": 26,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 458,
+      "packed": 26,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "comb",
+      "focus": "drawer"
+    },
+    {
+      "t": 460,
+      "packed": 26,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "comb",
+      "focus": "drawer"
+    },
+    {
+      "t": 462,
+      "packed": 26,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "comb",
+      "focus": null
+    },
+    {
+      "t": 464.1,
+      "packed": 26,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "comb",
+      "focus": "sort"
+    },
+    {
+      "t": 466.1,
+      "packed": 26,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "comb",
+      "focus": null
+    },
+    {
+      "t": 468.1,
+      "packed": 26,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 470.1,
+      "packed": 27,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 472.1,
+      "packed": 27,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 474.1,
+      "packed": 27,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 476.1,
+      "packed": 27,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 478.1,
+      "packed": 27,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "watch-his",
+      "focus": "drawer"
+    },
+    {
+      "t": 480.1,
+      "packed": 27,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 482.1,
+      "packed": 28,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 484.1,
+      "packed": 28,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 486.1,
+      "packed": 28,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 488.1,
+      "packed": 28,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 490.1,
+      "packed": 28,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "letters-unsent",
+      "focus": "drawer"
+    },
+    {
+      "t": 492.2,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 494.3,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 496.2,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 498.3,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 500.3,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 502.2,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 504.3,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 506.3,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 508.4,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 510.4,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 512.3,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "note-unfinished",
+      "focus": null
+    },
+    {
+      "t": 514.3,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "note-unfinished",
+      "focus": null
+    },
+    {
+      "t": 516.3,
+      "packed": 29,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "note-unfinished",
+      "focus": null
+    },
+    {
+      "t": 518.3,
+      "packed": 30,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 520.4,
+      "packed": 30,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 522.3,
+      "packed": 30,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": "hair-lock",
+      "focus": null
+    },
+    {
+      "t": 524.4,
+      "packed": 30,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 526.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 528.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 530.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 532.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 534.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 536.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 538.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 540.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 542.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 544.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 546.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 548.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 550.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 552.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 554.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 556.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 558.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 560.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 562.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 564.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 566.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 568.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 570.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 572.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 574.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 576.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 578.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 580.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 582.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 584.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 586.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 588.6,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 590.6,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 592.6,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 594.6,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 596.6,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 598.6,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 600.6,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 602.6,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 604.6,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 606.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 608.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 610.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 612.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 614.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 616.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 618.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 620.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 622.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 624.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 626.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 628.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 630.7,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 632.8,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 634.8,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 636.8,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 638.8,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 640.8,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 642.8,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 644.8,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 646.8,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 648.8,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 650.8,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 652.8,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 654.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 656.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 658.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 660.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 662.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 664.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 666.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 668.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 670.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 672.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 674.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 676.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 678.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 680.9,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 683,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 685,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 687,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 689,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 691,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 693,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 695,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 697,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 699,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 701,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 703,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 705,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 707,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 709.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 711.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 713.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 715.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 717.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 719.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 721.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 723.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 725.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 727.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 729.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 731.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 733.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 735.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 737.1,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 739.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 741.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 743.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 745.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 747.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 749.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 751.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 753.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 755.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 757.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 759.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 761.2,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 763.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 765.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 767.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 769.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 771.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 773.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 775.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 777.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 779.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 781.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 783.3,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 785.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 787.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 789.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 791.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 793.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 795.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 797.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 799.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 801.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 803.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 805.4,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 807.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 809.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 811.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 813.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 815.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 817.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 819.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 821.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 823.5,
+      "packed": 31,
+      "phase": 2,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 825.5,
+      "packed": 31,
+      "phase": 3,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 827.5,
+      "packed": 31,
+      "phase": 3,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 829.5,
+      "packed": 31,
+      "phase": 3,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 831.5,
+      "packed": 31,
+      "phase": 3,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 833.6,
+      "packed": 31,
+      "phase": 3,
+      "moved": [],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 835.6,
+      "packed": 31,
+      "phase": 3,
+      "moved": [
+        "wardrobe"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 837.6,
+      "packed": 31,
+      "phase": 3,
+      "moved": [
+        "wardrobe"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 839.6,
+      "packed": 31,
+      "phase": 3,
+      "moved": [
+        "wardrobe"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 841.6,
+      "packed": 31,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 843.6,
+      "packed": 31,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 845.6,
+      "packed": 31,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 847.6,
+      "packed": 31,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 849.7,
+      "packed": 31,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "suitcase",
+      "focus": null
+    },
+    {
+      "t": 851.7,
+      "packed": 31,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "suitcase",
+      "focus": null
+    },
+    {
+      "t": 853.7,
+      "packed": 31,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "suitcase",
+      "focus": null
+    },
+    {
+      "t": 855.7,
+      "packed": 31,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "suitcase",
+      "focus": null
+    },
+    {
+      "t": 857.7,
+      "packed": 32,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 859.7,
+      "packed": 32,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 861.8,
+      "packed": 32,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 863.7,
+      "packed": 32,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 865.8,
+      "packed": 32,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "cloth-tiger",
+      "focus": "item"
+    },
+    {
+      "t": 867.7,
+      "packed": 32,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "cloth-tiger",
+      "focus": null
+    },
+    {
+      "t": 869.7,
+      "packed": 32,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "cloth-tiger",
+      "focus": null
+    },
+    {
+      "t": 871.7,
+      "packed": 33,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 873.8,
+      "packed": 33,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "tickets",
+      "focus": "item"
+    },
+    {
+      "t": 875.8,
+      "packed": 33,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "tickets",
+      "focus": null
+    },
+    {
+      "t": 877.8,
+      "packed": 33,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "tickets",
+      "focus": null
+    },
+    {
+      "t": 879.8,
+      "packed": 33,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "tickets",
+      "focus": null
+    },
+    {
+      "t": 881.8,
+      "packed": 33,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "tickets",
+      "focus": null
+    },
+    {
+      "t": 883.8,
+      "packed": 34,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 885.8,
+      "packed": 34,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 887.9,
+      "packed": 34,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "wooden-box",
+      "focus": "item"
+    },
+    {
+      "t": 889.8,
+      "packed": 34,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "wooden-box",
+      "focus": null
+    },
+    {
+      "t": 891.8,
+      "packed": 34,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "wooden-box",
+      "focus": null
+    },
+    {
+      "t": 895,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 895.8,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 897.9,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 899.9,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 901.8,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 903.9,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 905.9,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 907.9,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 910,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 911.9,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 914,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 916,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 917.9,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 920,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 922,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 924,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 926,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 928,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 930,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 932,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 934,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 936,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "item"
+    },
+    {
+      "t": 938,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "shoes-his",
+      "focus": null
+    },
+    {
+      "t": 940,
+      "packed": 35,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "shoes-his",
+      "focus": null
+    },
+    {
+      "t": 942,
+      "packed": 36,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 944,
+      "packed": 36,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 946,
+      "packed": 36,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "pliers",
+      "focus": null
+    },
+    {
+      "t": 948.1,
+      "packed": 36,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "pliers",
+      "focus": null
+    },
+    {
+      "t": 950.1,
+      "packed": 36,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "pliers",
+      "focus": null
+    },
+    {
+      "t": 952.1,
+      "packed": 36,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 954.1,
+      "packed": 37,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "furniture"
+    },
+    {
+      "t": 956.1,
+      "packed": 37,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "tin-box",
+      "focus": null
+    },
+    {
+      "t": 958.1,
+      "packed": 37,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "tin-box",
+      "focus": null
+    },
+    {
+      "t": 960.1,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 962.1,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 964.1,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 966.1,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 968.2,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 970.2,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 972.2,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 974.2,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 976.2,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 978.2,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": "drawer"
+    },
+    {
+      "t": 980.2,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "certificate",
+      "focus": null
+    },
+    {
+      "t": 982.2,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "certificate",
+      "focus": null
+    },
+    {
+      "t": 984.2,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "certificate",
+      "focus": null
+    },
+    {
+      "t": 986.2,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "certificate",
+      "focus": null
+    },
+    {
+      "t": 988.3,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "certificate",
+      "focus": null
+    },
+    {
+      "t": 990.3,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "certificate",
+      "focus": null
+    },
+    {
+      "t": 992.3,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "certificate",
+      "focus": null
+    },
+    {
+      "t": 994.3,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "certificate",
+      "focus": null
+    },
+    {
+      "t": 996.3,
+      "packed": 38,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "certificate",
+      "focus": null
+    },
+    {
+      "t": 998.3,
+      "packed": 39,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 1000.3,
+      "packed": 39,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 1002.3,
+      "packed": 39,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 1004.3,
+      "packed": 39,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "wall-clock",
+      "focus": null
+    },
+    {
+      "t": 1006.3,
+      "packed": 39,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "wall-clock",
+      "focus": null
+    },
+    {
+      "t": 1008.3,
+      "packed": 39,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": "wall-clock",
+      "focus": null
+    },
+    {
+      "t": 1010.4,
+      "packed": 40,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": false,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 1012.4,
+      "packed": 40,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": true,
+      "ending": false,
+      "held": null,
+      "focus": "lamp"
+    },
+    {
+      "t": 1014.4,
+      "packed": 40,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": true,
+      "ending": false,
+      "held": null,
+      "focus": null
+    },
+    {
+      "t": 1016.4,
+      "packed": 40,
+      "phase": 3,
+      "moved": [
+        "wardrobe",
+        "desk",
+        "chair"
+      ],
+      "lampOff": true,
+      "ending": true,
+      "held": null,
+      "focus": null
+    }
+  ],
+  "items": [
+    {
+      "id": "lamp-oil",
+      "name": "煤油灯",
+      "phase": 1,
+      "took": true,
+      "got": "lamp-oil",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "radio",
+      "name": "电子管收音机",
+      "phase": 1,
+      "took": true,
+      "got": "radio",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "sewing-kit",
+      "name": "针线笸箩",
+      "phase": 1,
+      "took": true,
+      "got": "sewing-kit",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "mug-award",
+      "name": "搪瓷缸",
+      "phase": 1,
+      "took": true,
+      "got": "mug-award",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "album",
+      "name": "相册",
+      "phase": 1,
+      "took": true,
+      "got": "album",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "medal",
+      "name": "奖章",
+      "phase": 1,
+      "took": true,
+      "got": "medal",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "book-tang",
+      "name": "翻开的诗集",
+      "phase": 1,
+      "took": true,
+      "got": "glasses-read",
+      "instead": true,
+      "packed": true,
+      "also": true
+    },
+    {
+      "id": "quilt",
+      "name": "叠好的被褥",
+      "phase": 1,
+      "took": true,
+      "got": "quilt",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "photo-desk",
+      "name": "桌前相框",
+      "phase": 1,
+      "took": true,
+      "got": "photo-desk",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "chair-cover",
+      "name": "盖着布的椅子",
+      "phase": 1,
+      "took": true,
+      "got": "chair-cover",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "shoes-hers",
+      "name": "她的布鞋",
+      "phase": 1,
+      "took": true,
+      "got": "shoes-hers",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "pillbox",
+      "name": "七日药盒",
+      "phase": 1,
+      "took": true,
+      "got": "pillbox",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "pillow-her",
+      "name": "她的枕头",
+      "phase": 1,
+      "took": true,
+      "got": "pillow-her",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "bowl",
+      "name": "一只碗",
+      "phase": 1,
+      "took": true,
+      "got": "bowl",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "glass-water",
+      "name": "半杯水",
+      "phase": 1,
+      "took": true,
+      "got": "glass-water",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "note-today",
+      "name": "今天的字条",
+      "phase": 1,
+      "took": true,
+      "got": "note-today",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "cup-tea",
+      "name": "喝剩的茶",
+      "phase": 1,
+      "took": true,
+      "got": "cup-tea",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "badge-factory",
+      "name": "厂出入证",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "badge-factory",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "thimble",
+      "name": "顶针",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "thimble",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "magnifier",
+      "name": "放大镜",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "magnifier",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "wooden-box",
+      "name": "上锁的木匣",
+      "phase": 2,
+      "deferred": "locked",
+      "took": false,
+      "got": "wooden-box",
+      "instead": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "cabinet",
+          "c",
+          "",
+          true,
+          0.65
+        ],
+        "stand": [
+          -1.65,
+          0.82
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              -0.52,
+              -0.8
+            ],
+            "crouch": false,
+            "want": "写字台抽屉",
+            "tag": "aim",
+            "aim": [
+              -0.52,
+              0.52,
+              -1.66
+            ],
+            "got": "THIS",
+            "d": 1.39,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "hair-lock",
+      "name": "一绺胎发",
+      "phase": 2,
+      "openHost": false,
+      "took": false,
+      "got": "hair-lock",
+      "instead": false,
+      "diag": {
+        "host": "wooden-box",
+        "hostState": {
+          "open": false,
+          "pulled": 0,
+          "swing": 0,
+          "locked": true
+        },
+        "focus": [
+          "item",
+          "",
+          "wooden-box",
+          false,
+          0.98
+        ],
+        "stand": [
+          -1.58,
+          -0.07
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              -1.67,
+              0.42
+            ],
+            "crouch": false,
+            "tag": "aim",
+            "aim": [
+              -2.35,
+              0.21,
+              0.42
+            ],
+            "got": "item:wooden-box",
+            "d": 1.4,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "cloth-tiger",
+      "name": "布老虎",
+      "phase": 2,
+      "openHost": false,
+      "took": false,
+      "got": "cloth-tiger",
+      "instead": false,
+      "diag": {
+        "host": "wooden-box",
+        "hostState": {
+          "open": false,
+          "pulled": 0,
+          "swing": 0,
+          "locked": true
+        },
+        "focus": [
+          "item",
+          "",
+          "wooden-box",
+          false,
+          0.97
+        ],
+        "stand": [
+          -1.64,
+          0.05
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              -1.67,
+              0.42
+            ],
+            "crouch": false,
+            "tag": "aim",
+            "aim": [
+              -2.35,
+              0.21,
+              0.42
+            ],
+            "got": "item:wooden-box",
+            "d": 1.4,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "tape-measure",
+      "name": "软尺",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "tape-measure",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "key-brass",
+      "name": "黄铜钥匙",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "key-brass",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "uniform-small",
+      "name": "改小的校服",
+      "phase": 2,
+      "took": true,
+      "got": "uniform-small",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "qc-notebook",
+      "name": "质检记录本",
+      "phase": 2,
+      "took": true,
+      "got": "qc-notebook",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "shirt-his",
+      "name": "他的衬衫",
+      "phase": 2,
+      "took": true,
+      "got": "shirt-his",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "comb",
+      "name": "梳子",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "comb",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "watch-his",
+      "name": "停住的手表",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "watch-his",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "letters-unsent",
+      "name": "没有寄出的信",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "letters-unsent",
+      "instead": false,
+      "packed": true
+    },
+    {
+      "id": "tickets",
+      "name": "末班车车票",
+      "phase": 2,
+      "openHost": true,
+      "took": true,
+      "got": "note-unfinished",
+      "instead": true,
+      "packed": true,
+      "also": true
+    },
+    {
+      "id": "suitcase",
+      "name": "旧皮箱",
+      "phase": 3,
+      "took": false,
+      "got": "suitcase",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "item",
+          "",
+          "suitcase",
+          false,
+          0.75
+        ],
+        "stand": [
+          -1.87,
+          0.24
+        ],
+        "eye": 1.56,
+        "tries": [
+          {
+            "stand": [
+              -1.67,
+              0.42
+            ],
+            "crouch": false,
+            "tag": "aim",
+            "aim": [
+              -2.35,
+              0.21,
+              0.42
+            ],
+            "got": "item:wooden-box",
+            "d": 1.49,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "certificate",
+      "name": "奖状",
+      "phase": 3,
+      "took": false,
+      "got": "certificate",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "item",
+          "",
+          "certificate",
+          false,
+          0.84
+        ],
+        "stand": [
+          1.37,
+          -1.3
+        ],
+        "eye": 1.56,
+        "tries": [
+          {
+            "stand": [
+              -1.67,
+              0.42
+            ],
+            "crouch": false,
+            "tag": "aim",
+            "aim": [
+              -2.35,
+              0.21,
+              0.42
+            ],
+            "got": "item:wooden-box",
+            "d": 1.49,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "tin-box",
+      "name": "床底饼干盒",
+      "phase": 3,
+      "opened": false,
+      "kids": [
+        {
+          "id": "pliers",
+          "took": false,
+          "packed": false
+        }
+      ],
+      "took": false,
+      "got": "tin-box",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "furniture",
+          "",
+          "",
+          false,
+          1.46
+        ],
+        "stand": [
+          1.13,
+          0.35
+        ],
+        "eye": 1.47,
+        "tries": [
+          {
+            "stand": [
+              1.25,
+              0.42
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.11,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "wall-clock",
+      "name": "停摆的挂钟",
+      "phase": 3,
+      "took": false,
+      "got": "wall-clock",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "item",
+          "",
+          "wall-clock",
+          false,
+          0.86
+        ],
+        "stand": [
+          -1.81,
+          -1.37
+        ],
+        "eye": 1.56,
+        "tries": [
+          {
+            "stand": [
+              1.25,
+              0.42
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.11,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "pliers",
+      "name": "老虎钳",
+      "phase": 3,
+      "openHost": false,
+      "took": false,
+      "got": "pliers",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": "tin-box",
+        "hostState": {
+          "open": false,
+          "pulled": 0,
+          "swing": 0,
+          "locked": false
+        },
+        "focus": [
+          "item",
+          "",
+          "tin-box",
+          false,
+          1.01
+        ],
+        "stand": [
+          2.43,
+          -0.82
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              1.1,
+              0.53
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.28,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "shoes-his",
+      "name": "他擦亮的皮鞋",
+      "phase": 3,
+      "took": false,
+      "got": "shoes-his",
+      "instead": false,
+      "dragged": false,
+      "diag": {
+        "host": null,
+        "hostState": null,
+        "focus": [
+          "furniture",
+          "",
+          "",
+          false,
+          1.4
+        ],
+        "stand": [
+          1.35,
+          1.19
+        ],
+        "eye": 1.47,
+        "tries": [
+          {
+            "stand": [
+              1.1,
+              0.53
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.28,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "drag": "wardrobe",
+      "ok": true,
+      "key": "wardrobe",
+      "moved": 0.62,
+      "recorded": true
+    },
+    {
+      "drag": "desk",
+      "ok": true,
+      "key": "desk",
+      "moved": 0.5,
+      "recorded": true
+    },
+    {
+      "drag": "chair",
+      "ok": true,
+      "key": "chair",
+      "moved": 0.7,
+      "recorded": true
+    },
+    {
+      "id": "suitcase",
+      "retry": 1,
+      "took": true,
+      "got": "suitcase",
+      "packed": true
+    },
+    {
+      "id": "wooden-box",
+      "retry": 1,
+      "opened": true,
+      "kids": [
+        {
+          "id": "cloth-tiger",
+          "took": true,
+          "packed": true
+        },
+        {
+          "id": "tickets",
+          "took": true,
+          "packed": true
+        }
+      ],
+      "took": true,
+      "got": "wooden-box",
+      "packed": true
+    },
+    {
+      "id": "cloth-tiger",
+      "retry": 1,
+      "took": false,
+      "got": "cloth-tiger",
+      "diag": {
+        "host": "wooden-box",
+        "hostState": {
+          "open": true,
+          "pulled": 0,
+          "swing": 0,
+          "locked": true
+        },
+        "focus": null,
+        "stand": [
+          -1.39,
+          -0.21
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              1.1,
+              0.53
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.28,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "tickets",
+      "retry": 1,
+      "took": false,
+      "got": "tickets",
+      "diag": {
+        "host": "wooden-box",
+        "hostState": {
+          "open": true,
+          "pulled": 0,
+          "swing": 0,
+          "locked": true
+        },
+        "focus": null,
+        "stand": [
+          -0.05,
+          -0.66
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              1.1,
+              0.53
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.28,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "shoes-his",
+      "retry": 1,
+      "took": true,
+      "got": "shoes-his",
+      "packed": true
+    },
+    {
+      "id": "tin-box",
+      "retry": 1,
+      "opened": true,
+      "kids": [
+        {
+          "id": "pliers",
+          "took": true,
+          "packed": true
+        }
+      ],
+      "took": true,
+      "got": "tin-box",
+      "packed": true
+    },
+    {
+      "id": "pliers",
+      "retry": 1,
+      "took": false,
+      "got": "pliers",
+      "diag": {
+        "host": "tin-box",
+        "hostState": {
+          "open": true,
+          "pulled": 0,
+          "swing": 0,
+          "locked": false
+        },
+        "focus": null,
+        "stand": [
+          -1.07,
+          0.51
+        ],
+        "eye": 0.9,
+        "tries": [
+          {
+            "stand": [
+              1.33,
+              0.77
+            ],
+            "crouch": true,
+            "tag": "aim",
+            "aim": [
+              1.95,
+              0.18,
+              -0.07
+            ],
+            "got": "item:tin-box",
+            "d": 1.35,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "certificate",
+      "retry": 1,
+      "took": true,
+      "got": "certificate",
+      "packed": true
+    },
+    {
+      "id": "wall-clock",
+      "retry": 1,
+      "took": true,
+      "got": "wall-clock",
+      "packed": true
+    }
+  ],
+  "finale": {
+    "lampOff": true,
+    "ending": true,
+    "finished": true,
+    "packed": 40
+  },
+  "unpacked": [],
+  "packed": 40,
+  "total": 40,
+  "finished": true,
+  "moved": [
+    "wardrobe",
+    "desk",
+    "chair"
+  ],
+  "memories": 11,
+  "pageerrors": []
+}

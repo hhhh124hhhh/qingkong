@@ -1,0 +1,63 @@
+{
+  "assets": [
+    {
+      "path": "D:\\v2fun-ai-3d\\qingkong\\source-models\\cloth-tiger.glb",
+      "bytes": 48174148,
+      "sha256": "1c307e7008f6cf5761480f76e12b60490f23637d00db6f3c0e9cf4b8bae2ee92",
+      "format": "GLB 2.0",
+      "uniqueMeshTriangles": 499864,
+      "defaultSceneTriangles": 499864,
+      "primitives": [
+        {
+          "mesh": 0,
+          "primitive": 0,
+          "name": "mesh_uv.obj",
+          "vertices": 297339,
+          "triangles": 499864,
+          "mode": 4,
+          "localAccessorBounds": [
+            [
+              -0.33860188722610474,
+              -0.5646085739135742,
+              -0.9000000357627869
+            ],
+            [
+              0.33860188722610474,
+              0.5646085739135742,
+              0.9000000357627869
+            ]
+          ],
+          "material": 0,
+          "attributes": [
+            "POSITION",
+            "TEXCOORD_0"
+          ]
+        }
+      ],
+      "nodeCount": 1,
+      "nodes": [
+        {
+          "mesh": 0,
+          "name": "mesh_uv.obj"
+        }
+      ],
+      "materialCount": 1,
+      "images": [
+        {
+          "mimeType": "image/png",
+          "bufferView": 2
+        },
+        {
+          "mimeType": "image/png",
+          "bufferView": 3
+        }
+      ],
+      "externalResources": [],
+      "extensionsRequired": [],
+      "warnings": [],
+      "scope": "Metadata only; not render, UV quality, geometry integrity, orientation or world bounds validation"
+    }
+  ],
+  "errors": [],
+  "skippedNonGLB": 0
+}
