@@ -9,6 +9,13 @@
     "build": "npm run build && npm run preview",
     "index": "assembly/index.html"
   },
+  "repo": {
+    "url": "https://github.com/hhhh124hhhh/qingkong",
+    "visibility": "public",
+    "branch": "main",
+    "commits": "e29acd7 初版 + 公开前清理 + Release 说明",
+    "note": "仓库只含代码、文档、12 张截图、验收报告与游戏实际加载的 17.6MB 布老虎 GLB；.env / api-jobs / .v2fun / evidence/video / exports / source-models 全部不入库"
+  },
   "artifacts": {
     "source": "assembly/src/**",
     "aiMeshRaw": { "path": "source-models/cloth-tiger.glb", "bytes": 48174148, "sha256": "1c307e7008f6cf5761480f76e12b60490f23637d00db6f3c0e9cf4b8bae2ee92" },
