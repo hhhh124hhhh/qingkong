@@ -3,7 +3,7 @@
   "scene": "《清空》V0.1 —— 一间 5.4m × 4.5m × 2.86m 的老公寓卧室（北窗、南门、西衣柜），遗物整理师的第一人称整理现场",
   "modelingMode": "hybrid",
   "engine": "three@0.187.0 + vite@8.4.0（纯浏览器，无外部资源下载，除一件 V2Fun 网格）",
-  "skill": "v2fun-ai-3d 1.0.0 (bundled runtime, cn server)",
+  "skill": "v2fun-ai-3d 1.0.0 (bundled runtime, cn server)；文中引用的 ai-generation.md / modeling-routes.md 等路径都是该 Skill 自带的 references/，未随本仓库分发",
   "creditSpend": {
     "balance_before": 53.0,
     "authorized_new_tasks": 1,

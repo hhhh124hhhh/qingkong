@@ -1,8 +1,8 @@
 {
-  "note": "V2Fun 生成链路的可核对凭证。不含任何 API Key，也不含带签名的临时下载 URL（那类地址会泄露 AccessKeyId 且 1 小时即失效）。",
+  "note": "V2Fun 生成链路的可核对凭证。不含任何 API Key、凭证摘要全文，也不含带签名的临时下载 URL（那类地址会泄露 AccessKeyId 且 1 小时即失效）。",
   "generatedAt": "2026-12-01",
   "skill": "v2fun-ai-3d 1.0.0（bundled runtime，cn 区，https://api.v2fun.art/api/v1）",
-  "credentialFingerprint": "3d5c26dbbc7df64a6720e5e61796012a8db25ea52f63eeacad87ae1660d2cf62",
+  "credentialFingerprint": "3d5c26dbbc7d…（SHA-256 前 12 位；完整值只在本地 .v2fun/server.json，公开仓库不放可离线校验的凭证摘要）",
   "parts": [
     {
       "id": "cloth-tiger",
