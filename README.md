@@ -76,6 +76,8 @@ node scripts/export-glb.mjs          # 把当前场景导出为 glb（存档/复
 
 ## 大文件（不入库）
 
+这八件（合计 1.19GB，含 SHA-256 清单）已挂在 **[Release v0.1](https://github.com/hhhh124hhhh/qingkong/releases/tag/v0.1)**，下表是本地路径与复现命令。
+
 以下交付物单文件超过 GitHub 的 100MB 上限，只留在本地/网盘，仓库里给的是复现命令：
 
 | 产物 | 体积 | 重新生成 |

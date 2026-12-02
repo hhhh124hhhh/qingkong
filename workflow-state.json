@@ -14,7 +14,8 @@
     "visibility": "public",
     "branch": "main",
     "commits": "e29acd7 初版 + 公开前清理 + Release 说明",
-    "note": "仓库只含代码、文档、12 张截图、验收报告与游戏实际加载的 17.6MB 布老虎 GLB；.env / api-jobs / .v2fun / evidence/video / exports / source-models 全部不入库"
+    "note": "仓库只含代码、文档、12 张截图、验收报告与游戏实际加载的 17.6MB 布老虎 GLB；.env / api-jobs / .v2fun / evidence/video / exports / source-models 全部不入库",
+    "release": "https://github.com/hhhh124hhhh/qingkong/releases/tag/v0.1 —— 8 个资产全部 uploaded，字节数与本地一致（一镜到底 webm/mp4、两版 showcase、两份场景 GLB、V2Fun 原始网格），SHA-256 清单见 reports/release-notes.md"
   },
   "artifacts": {
     "source": "assembly/src/**",
@@ -60,7 +61,7 @@
     "投稿前自行确认平台要的封装格式（当前 webm + mp4 双份齐备）"
   ],
   "issues": "见 reports/known-issues.md（18 条，含资产面数、约定式物理、录制帧率、GLB 导出口径、两版 showcase 的差异、预算导致的官方流程偏离）",
-  "nextAction": "停在 V0.1，不自行进入下一版本（任务书 STOP 条件）。后续动作属于参赛流程而非开发：12-08 前提交项目资料表（仓库链接 + 封面），12-05~12-12 可投最佳媒体奖",
+  "nextAction": "停在 V0.1，不自行进入下一版本（任务书 STOP 条件）。后续动作属于参赛流程而非开发：12-08 前把 https://github.com/hhhh124hhhh/qingkong （Release v0.1 有实机录像）填进飞书项目资料表并附封面，12-05~12-12 可投最佳媒体奖",
   "scopeGuard": {
     "oneRoom": true,
     "oneStory": true,
