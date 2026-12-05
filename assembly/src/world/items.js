@@ -649,19 +649,56 @@ export function createItem(kind, opts = {}) {
   return r;
 }
 
-export async function loadClothTiger(url) {
+// 某些 AI 输出会带离群的杂散顶点，把包围盒撑成大立方体（例如顶针：主体很小，
+// bbox 却是 1.8³）。用顶点分位数裁掉两端各 1%，估出主体真实尺寸。
+function robustBox(root, trim = 0.01) {
+  const vals = [[], [], []];
+  root.traverse((o) => {
+    if (!o.isMesh) return;
+    const p = o.geometry.attributes.position;
+    if (!p) return;
+    for (let i = 0; i < p.count; i++) {
+      vals[0].push(p.getX(i));
+      vals[1].push(p.getY(i));
+      vals[2].push(p.getZ(i));
+    }
+  });
+  const min = [Infinity, Infinity, Infinity];
+  const max = [-Infinity, -Infinity, -Infinity];
+  for (let a = 0; a < 3; a++) {
+    const arr = vals[a];
+    if (!arr.length) return null;
+    arr.sort((x, y) => x - y);
+    min[a] = arr[Math.floor(arr.length * trim)];
+    max[a] = arr[Math.floor(arr.length * (1 - trim))];
+  }
+  return { min, max };
+}
+
+export async function loadV2FunItem(url, targetMaxDim, opts = {}) {
+  const {
+    grip = { type: 'palm', offset: [0, -0.03, 0] },
+    mass = 0.3,
+    kind = 'v2fun',
+    materialCue = null,
+    robustBox: useRobustBox = false,
+  } = opts;
   const loader = new GLTFLoader();
   const glb = await loader.loadAsync(url);
   const root = glb.scene;
+  let tris = 0;
   root.traverse((o) => {
     if (!o.isMesh) return;
     const g = o.geometry;
     if (!g.attributes.normal) g.computeVertexNormals();
+    if (g.index) tris += g.index.count / 3;
+    else if (g.attributes.position) tris += g.attributes.position.count / 3;
     o.castShadow = true; o.receiveShadow = true;
     const mats = Array.isArray(o.material) ? o.material : [o.material];
     for (const m of mats) {
       if (!m) continue;
       m.side = THREE.DoubleSide;
+      // 场景没有环境贴图，PBR 金属会发黑，统一压掉
       m.metalness = 0.06;
       m.roughness = 1;
       if (m.metalnessMap) { m.metalnessMap = null; }
@@ -669,9 +706,26 @@ export async function loadClothTiger(url) {
     }
   });
   const bb = new THREE.Box3().setFromObject(root);
-  const size = bb.getSize(new THREE.Vector3());
+  let size = bb.getSize(new THREE.Vector3());
+  if (useRobustBox) {
+    const rb = robustBox(root);
+    if (rb) {
+      const rs = new THREE.Vector3(rb.max[0] - rb.min[0], rb.max[1] - rb.min[1], rb.max[2] - rb.min[2]);
+      // 鲁棒尺寸明显小于原始 bbox 时才采纳（说明确实有离群点）
+      if (rs.length() > 0 && rs.length() < size.length() * 0.92) {
+        size = rs;
+        const shift = new THREE.Vector3(
+          (rb.min[0] + rb.max[0]) / 2 - (bb.min.x + bb.max.x) / 2,
+          (rb.min[1] + rb.max[1]) / 2 - (bb.min.y + bb.max.y) / 2,
+          (rb.min[2] + rb.max[2]) / 2 - (bb.min.z + bb.max.z) / 2,
+        );
+        root.position.add(shift);
+      }
+    }
+  }
   const maxDim = Math.max(size.x, size.y, size.z);
-  const s = 0.26 / maxDim;
+  // V2Fun 输出最长边固定 1.8，这里按目标最长边重缩放
+  const s = targetMaxDim / maxDim;
   root.scale.setScalar(s);
   root.updateMatrixWorld(true);
   const bb2 = new THREE.Box3().setFromObject(root);
@@ -679,9 +733,23 @@ export async function loadClothTiger(url) {
   root.position.sub(c2);
   const wrap = new THREE.Group();
   wrap.add(root);
+  const finalSize = bb2.getSize(new THREE.Vector3());
   return {
-    group: wrap, size: [bb2.getSize(new THREE.Vector3()).x, bb2.getSize(new THREE.Vector3()).y, bb2.getSize(new THREE.Vector3()).z],
-    grip: { type: 'two', offset: [0, -0.03, 0] }, mass: 0.3, kind: 'clothTiger', source: 'v2fun_ai3d',
-    inner: root, rawSize: size,
+    group: wrap,
+    size: [finalSize.x, finalSize.y, finalSize.z],
+    grip, mass, kind, materialCue,
+    source: 'v2fun_ai3d',
+    inner: root,
+    rawSize: size,
+    tris: Math.round(tris),
   };
+}
+
+export async function loadClothTiger(url) {
+  return loadV2FunItem(url, 0.26, {
+    grip: { type: 'two', offset: [0, -0.03, 0] },
+    mass: 0.3,
+    kind: 'clothTiger',
+    materialCue: 'cloth_rustle',
+  });
 }

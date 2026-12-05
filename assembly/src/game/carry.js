@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 
-const ONE = { palm: { pos: [0, 0.006, 0.006], rot: [0, 0, 0] }, pinch: { pos: [0, 0, 0.004], rot: [-0.3, 0, 0] } };
+const ONE = { palm: { pos: [0.14, -0.14, -0.36], rot: [0, 0, 0] }, pinch: { pos: [0.14, -0.14, -0.36], rot: [-0.3, 0, 0] } };
 const TWO = { pos: [0, -0.19, 0.44], rot: [0.12, 0, 0] };
 const _v = new THREE.Vector3();
 const _v2 = new THREE.Vector3();
@@ -52,9 +52,7 @@ export class Carry {
       item.group.rotation.set(0, 0, 0);
       item.holdMode = 'two';
     } else {
-      const anchorName = item.grip.type === 'pinch' ? 'pinch' : 'grip';
-      const hand = this.hands.arms.R.hand[anchorName];
-      hand.add(item.group);
+      this.hands.itemAnchor.add(item.group);
       const base = ONE[item.grip.type] || ONE.palm;
       item.holdBase = base;
       item.group.position.set(base.pos[0], base.pos[1], base.pos[2]);

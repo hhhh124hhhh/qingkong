@@ -1,5 +1,38 @@
 import * as THREE from 'three';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { fabricWeave, normalFromLuminance } from '../core/textures.js';
+
+// V2Fun 生成的中年工装人物（网页版绑骨）裁出的双手，替换程序化手套手的外观。
+// 指骨命名与官方绑骨一致（LeftHandThumb1-4 …），由现有 POSES curl 值直接驱动。
+// 右手裁切件混入了绑骨测试动作的木棍拉伸杂散面，改用左手镜像（负 scale.x 翻转）。
+const AI_HAND_URL = { L: '/models/worker-hand-L.glb', R: '/models/worker-hand-L.glb' };
+const AI_HAND_MIRROR = { L: false, R: true };
+const AI_FINGERS = ['Index', 'Middle', 'Ring', 'Pinky', 'Thumb'];
+
+function keepHandTriangles(mesh, prefix) {
+  const geometry = mesh.geometry;
+  const index = geometry.index;
+  const joints = geometry.attributes.skinIndex;
+  const weights = geometry.attributes.skinWeight;
+  if (!index || !joints || !weights || !mesh.skeleton) return;
+  const handJoints = new Set();
+  mesh.skeleton.bones.forEach((bone, i) => {
+    if (bone.name === prefix || bone.name.startsWith(prefix + 'Thumb') || bone.name.startsWith(prefix + 'Index') || bone.name.startsWith(prefix + 'Middle') || bone.name.startsWith(prefix + 'Ring') || bone.name.startsWith(prefix + 'Pinky')) handJoints.add(i);
+  });
+  const kept = [];
+  for (let i = 0; i < index.count; i += 3) {
+    let handWeight = 0;
+    for (let k = 0; k < 3; k++) {
+      const v = index.getX(i + k);
+      for (let s = 0; s < 4; s++) {
+        if (handJoints.has(joints.getComponent(v, s))) handWeight += weights.getComponent(v, s);
+      }
+    }
+    if (handWeight >= 1.5) kept.push(index.getX(i), index.getX(i + 1), index.getX(i + 2));
+  }
+  geometry.setIndex(kept);
+  geometry.computeBoundingSphere();
+}
 
 const POSES = {
   relax: [0.26, 0.24, 0.22, 0.2, 0.3],
@@ -40,13 +73,16 @@ function makeHand(side, mat) {
   const g = new THREE.Group();
   g.name = 'hand' + side;
 
-  const palm = new THREE.Mesh(new THREE.BoxGeometry(0.078, 0.026, 0.082), mat);
-  palm.geometry.translate(0, 0, 0.041);
+  const palm = new THREE.Mesh(new THREE.SphereGeometry(1, 16, 12), mat);
+  palm.scale.set(0.039, 0.016, 0.052);
+  palm.position.z = 0.043;
   g.add(palm);
-  const palmTop = new THREE.Mesh(new THREE.BoxGeometry(0.072, 0.012, 0.05), mat);
-  palmTop.position.set(0, 0.016, 0.06);
+  const palmTop = new THREE.Mesh(new THREE.SphereGeometry(1, 16, 10), mat);
+  palmTop.scale.set(0.035, 0.009, 0.031);
+  palmTop.position.set(0, 0.012, 0.058);
   g.add(palmTop);
-  const knuckles = new THREE.Mesh(new THREE.BoxGeometry(0.076, 0.02, 0.02), mat);
+  const knuckles = new THREE.Mesh(new THREE.CapsuleGeometry(0.011, 0.054, 4, 10), mat);
+  knuckles.rotation.z = Math.PI / 2;
   knuckles.position.set(0, 0.002, 0.084);
   g.add(knuckles);
 
@@ -110,7 +146,7 @@ export class Hands {
       arm.add(hand.group);
       this.rig.add(arm);
       this.arms[side] = {
-        arm, forearm, hand, side: s,
+        arm, forearm, cuff, hand, side: s,
         wrist: new THREE.Vector3(0.2 * s, -0.42, -0.44),
         wristT: new THREE.Vector3(0.2 * s, -0.42, -0.44),
         roll: -0.45 * s, rollT: -0.45 * s,
@@ -118,6 +154,9 @@ export class Hands {
         reach: 0, reachT: 0, visible: 1,
         length: 0.42,
       };
+    }
+    for (const A of Object.values(this.arms)) {
+      A.arm.traverse((o) => { if (o.isMesh) o.visible = false; });
     }
     this.state = 'idle';
     this.stiffness = 9;
@@ -129,6 +168,103 @@ export class Hands {
     this._q = new THREE.Quaternion();
     this._up = new THREE.Vector3(0, 1, 0);
     this._dir = new THREE.Vector3();
+    this.aiReady = false;
+    if (globalThis.__QK_AI_HANDS === true) this._loadAIHands();
+  }
+
+  async _loadAIHands() {
+    const loader = new GLTFLoader();
+    try {
+      for (const key of ['L', 'R']) {
+        const glb = await loader.loadAsync(AI_HAND_URL[key]);
+        this._attachAIHand(key, glb.scene);
+      }
+      this.aiReady = true;
+    } catch (e) {
+      // 加载失败保留程序化手套手，流程不断
+      console.warn('[hands] AI 手加载失败，使用程序化手', e);
+    }
+  }
+
+  _attachAIHand(key, scene) {
+    const A = this.arms[key];
+    // 统一按左手骨骼对齐，右手实例整体镜像
+    const prefix = 'LeftHand';
+    const mirror = AI_HAND_MIRROR[key];
+    const bones = {};
+    let skinned = null;
+    scene.traverse((o) => {
+      if (o.isBone) bones[o.name] = o;
+      if (o.isSkinnedMesh) {
+        skinned = o;
+        keepHandTriangles(o, prefix);
+        o.castShadow = false;
+        o.frustumCulled = false;
+        const mats = Array.isArray(o.material) ? o.material : [o.material];
+        for (const m of mats) {
+          if (!m) continue;
+          m.side = THREE.DoubleSide;
+          m.metalness = 0.06;
+          m.roughness = 1;
+          if (m.metalnessMap) m.metalnessMap = null;
+          m.needsUpdate = true;
+        }
+      }
+    });
+    const wrist = bones[prefix];
+    const middle = bones[prefix + 'Middle1'];
+    const index = bones[prefix + 'Index1'];
+    const pinky = bones[prefix + 'Pinky1'];
+    if (!wrist || !middle || !index || !pinky || !skinned) return;
+
+    scene.updateMatrixWorld(true);
+    const wPos = wrist.getWorldPosition(new THREE.Vector3());
+    const mPos = middle.getWorldPosition(new THREE.Vector3());
+    const iPos = index.getWorldPosition(new THREE.Vector3());
+    const pPos = pinky.getWorldPosition(new THREE.Vector3());
+
+    // AI 手局部基：fwd=腕→中指根，across=小指→食指，normal=掌心朝外
+    const fwd = mPos.clone().sub(wPos).normalize();
+    const across = iPos.clone().sub(pPos).normalize();
+    const normal = new THREE.Vector3().crossVectors(across, fwd).normalize();
+    // 目标基（hand.group 局部空间）：手指 +Z，掌心 -Y；统一按左手对齐，右手靠镜像翻转
+    const tAcross = new THREE.Vector3(-1, 0, 0);
+    const tNormal = new THREE.Vector3(0, -1, 0);
+    const tFwd = new THREE.Vector3(0, 0, 1);
+    const bAi = new THREE.Matrix4().makeBasis(across, normal, fwd);
+    const bT = new THREE.Matrix4().makeBasis(tAcross, tNormal, tFwd);
+    const q = new THREE.Quaternion().setFromRotationMatrix(bT.multiply(bAi.invert()));
+
+    const handLen = mPos.distanceTo(wPos);
+    const scale = 0.078 / Math.max(handLen, 1e-4);
+
+    const wrap = new THREE.Group();
+    wrap.name = 'aihand' + key;
+    wrap.quaternion.copy(q);
+    wrap.scale.set(mirror ? -scale : scale, scale, scale);
+    // 腕部落在程序化掌心起点略后，袖口盖住前臂衔接处（镜像侧 x 取负）
+    const wLocal = wPos.clone().multiply(new THREE.Vector3(mirror ? -scale : scale, scale, scale)).applyQuaternion(q);
+    wrap.position.set(0, 0, 0.01).sub(wLocal);
+    wrap.add(scene);
+    A.hand.group.add(wrap);
+
+    // 藏掉程序化手套外观，保留 grip/pinch 锚点与关节组（交互与姿态数学不变）
+    for (const f of A.hand.fingers) f.root.traverse((o) => { if (o.isMesh) o.visible = false; });
+    A.hand.thumb.root.traverse((o) => { if (o.isMesh) o.visible = false; });
+    if (A.hand.palm) A.hand.palm.visible = false;
+    A.hand.group.traverse((o) => {
+      if (o.isMesh && !o.isSkinnedMesh && o.parent === A.hand.group) o.visible = false;
+    });
+
+    // 指骨驱动表：记录静止姿态，curl 作为增量叠加
+    A.aiBones = AI_FINGERS.map((name) => {
+      const chain = [];
+      for (let i = 1; i <= 3; i++) {
+        const b = bones[prefix + name + i];
+        if (b) chain.push({ bone: b, restX: b.rotation.x });
+      }
+      return chain;
+    });
   }
 
   pose(side, name) {
@@ -222,8 +358,22 @@ export class Hands {
         const tgt = (A.curlT[4] ?? 0.3) * (j === 0 ? 0.9 : 1.1);
         th[j].rotation.x += (tgt - th[j].rotation.x) * Math.min(1, dt * 13);
       }
-      A.forearm.scale.z = Math.max(0.55, reachRatio);
-      A.forearm.position.z = -0.2 * Math.max(0.55, reachRatio);
+      // AI 手指骨：同一组 curl 值叠加在静止姿态上
+      if (A.aiBones) {
+        for (let f = 0; f < A.aiBones.length; f++) {
+          const want = A.curlT[f] ?? 0.25;
+          const chain = A.aiBones[f];
+          for (let j = 0; j < chain.length; j++) {
+            const w = j === 0 ? 0.75 : j === 1 ? 0.9 : 0.6;
+            const tgt = chain[j].restX + want * w;
+            chain[j].bone.rotation.x += (tgt - chain[j].bone.rotation.x) * Math.min(1, dt * 14);
+          }
+        }
+      }
+      const forearmLength = Math.max(0.08, Math.min(dist, A.length));
+      A.forearm.scale.z = forearmLength / 0.4;
+      A.forearm.position.z = forearmLength / 2;
+      A.cuff.position.z = forearmLength - 0.012;
     }
     this.itemAnchor.updateMatrixWorld();
     return this;

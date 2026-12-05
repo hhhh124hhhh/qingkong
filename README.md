@@ -76,6 +76,8 @@ node scripts/export-glb.mjs          # 把当前场景导出为 glb（存档/复
 
 ## 大文件（不入库）
 
+V2Fun 新增物件与手部模型统一挂在 **[Release v0.2](https://github.com/hhhh124hhhh/qingkong/releases/tag/v0.2)** 的 `qingkong-models-v0.2.zip`。下载后把压缩包内的 `models/` 合并到 `assembly/public/models/`；未下载时游戏自动使用程序化物件，不影响通关。
+
 这八件（合计 1.19GB，含 SHA-256 清单）已挂在 **[Release v0.1](https://github.com/hhhh124hhhh/qingkong/releases/tag/v0.1)**，下表是本地路径与复现命令。
 
 以下交付物单文件超过 GitHub 的 100MB 上限，只留在本地/网盘，仓库里给的是复现命令：

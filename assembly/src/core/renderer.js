@@ -50,6 +50,8 @@ export class Stage {
     this.scene = new THREE.Scene();
     this.camera = new THREE.PerspectiveCamera(66, width / height, 0.05, 60);
     this.camera.rotation.order = 'YXZ';
+    // 手等第一人称附件挂在相机下，相机必须在场景图里它们才会被渲染
+    this.scene.add(this.camera);
 
     this.world = new THREE.Group();
     this.world.name = 'world';

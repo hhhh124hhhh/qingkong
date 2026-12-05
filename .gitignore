@@ -8,6 +8,10 @@ evidence/video/_concat.txt
 evidence/video/_superseded-*
 *.log
 *.bak
+logs/
+__pycache__/
+assembly/public/models/*.glb
+!assembly/public/models/cloth-tiger.glb
 
 # 体积超过 GitHub 单文件 100MB 上限，仓库不收录；本地路径与复现命令见 README「大文件」
 evidence/video/

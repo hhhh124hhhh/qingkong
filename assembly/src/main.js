@@ -7,7 +7,7 @@ import { Hands } from './player/hands.js';
 import { buildRoom } from './world/room.js';
 import { buildFurniture } from './world/furniture.js';
 import { populate } from './world/populate.js';
-import { loadClothTiger } from './world/items.js';
+import { loadClothTiger, loadV2FunItem } from './world/items.js';
 import { ROOM, SPAWN, FURNITURE_BOX } from './world/spec.js';
 import { buildSorting } from './game/sorting.js';
 import { Interact, FURN_NAME } from './game/interact.js';
@@ -19,6 +19,64 @@ import { Hud } from './game/hud.js';
 import { Autopilot } from './game/autopilot.js';
 
 const MODEL_URL = new URL('models/cloth-tiger.glb', document.baseURI).href;
+
+// 参赛版 V2Fun 深度化：把程序化占位件换成 AI 网格。
+// 每项 = [遗物 id, 模型文件, 目标最长边(米), 交互参数]
+// 程序化物件的 group 原点在底部，AI 网格原点是几何中心，所以默认抬高半个高度；
+// yOffset:'center' 表示该件原本就是中心对齐，不需要补偿。
+const V2FUN_SWAPS = [
+  ['radio', 'models/radio-1972.glb', 0.42, { grip: { type: 'palm', offset: [0, -0.02, 0] }, mass: 2.2, materialCue: 'wood_knock' }],
+  ['shoes-his', 'models/shoes-his-2011.glb', 0.27, { grip: { type: 'two', offset: [0, -0.02, 0] }, mass: 0.5, materialCue: 'leather' }],
+  // 钥匙：AI 输出长边在 Y 轴，原程序化在 X 轴，需绕 Z 转 -90°；且原实现就是中心对齐
+  ['key-brass', 'models/key-brass-1975.glb', 0.06, {
+    grip: { type: 'pinch', offset: [0, -0.004, 0] }, mass: 0.03,
+    yOffset: 'center', rotate: [0, 0, -Math.PI / 2],
+  }],
+  // 挂钟：AI 输出是平躺的（宽 1.74 在 X、长 1.8 在 Z、厚 0.86 在 Y），
+  // 要立起来贴墙 → 绕 X 转 -90°，把 Z（钟高）转成 Y，厚度留在 Z 轴
+  ['wall-clock', 'models/wall-clock-1989.glb', 0.46, {
+    grip: { type: 'palm', offset: [0, -0.02, 0] }, mass: 1.2,
+    rotate: [-Math.PI / 2, 0, 0],
+  }],
+  // 老花镜：AI 输出镜腿朝上竖着（长边在 Y），要平放在写字台上 → 绕 X 转 90°
+  ['glasses-read', 'models/glasses-read-1996.glb', 0.14, {
+    grip: { type: 'palm', offset: [0, -0.01, 0] }, mass: 0.03,
+    rotate: [Math.PI / 2, 0, 0],
+  }],
+  // 手表：AI 输出是表带平铺的长条，正好平放在床头柜抽屉里
+  ['watch-his', 'models/watch-his-2011.glb', 0.22, {
+    grip: { type: 'palm', offset: [0, -0.01, 0] }, mass: 0.05,
+    rotate: [0, 0, 0],
+  }],
+  // 搪瓷缸：AI 输出高 1.8（Y 轴），杯身比例正常，直立即可
+  ['mug-award', 'models/mug-award-1978.glb', 0.095, {
+    grip: { type: 'palm', offset: [0, -0.01, 0] }, mass: 0.3,
+  }],
+  // 煤油灯：AI 输出高 1.8（Y 轴），灯罩/油壶/底座都直立
+  ['lamp-oil', 'models/lamp-oil-1955.glb', 0.32, {
+    grip: { type: 'palm', offset: [0, -0.03, 0] }, mass: 0.6,
+  }],
+  // 旧皮箱：AI 比例偏方（1.8:1.33:1.44），缩到 0.55 让它在衣柜顶上不突兀
+  ['suitcase', 'models/suitcase-1972.glb', 0.55, {
+    grip: { type: 'two', offset: [0, -0.03, 0] }, mass: 3.0,
+  }],
+  // 奖章：AI 输出是绶带垂下 1.8、章体直径 0.57，按绶带总长缩到 0.15
+  ['medal', 'models/medal-1983.glb', 0.15, {
+    grip: { type: 'pinch', offset: [0, -0.01, 0] }, mass: 0.08,
+  }],
+  // 他的衬衫：是挂在衣柜横杆上的（不是平放），AI 输出长边在 X，需绕 Z 转 90° 让它竖挂
+  ['shirt-his', 'models/shirt-his-2003.glb', 0.62, {
+    grip: { type: 'two', offset: [0, -0.03, 0] }, mass: 0.4,
+    rotate: [0, 0, Math.PI / 2],
+  }],
+  // 顶针：AI 输出带离群顶点（bbox 1.8³），必须用鲁棒包围盒，否则主体会被压成米粒
+  ['thimble', 'models/thimble-1965.glb', 0.022, {
+    grip: { type: 'pinch', offset: [0, -0.006, 0] }, mass: 0.02,
+    robustBox: true,
+  }],
+];
+// 木匣（wooden-box）不参与 AI 化：它是有开合动画的容器（lid 独立枢轴 + 锁扣 + 内容锚点），
+// AI 网格一体成型、盖子无法分离，替换会断掉 b-box 节拍与取布老虎的流程。
 
 export class Game {
   constructor(canvas) {
@@ -115,6 +173,50 @@ export class Game {
       window.__qingkong = window.__qingkong || {};
       window.__qingkong.tiger = { ok: false, error: String(err && err.message || err) };
     });
+
+    // 参赛版：把程序化占位件换成 V2Fun 生成的 AI 网格（原地替换，保留位置与朝向）
+    for (const [id, path, maxDim, opts] of V2FUN_SWAPS) {
+      const url = new URL(path, document.baseURI).href;
+      loadV2FunItem(url, maxDim, opts).then((rec) => {
+        const slot = this.pop.byId.get(id);
+        if (!slot) return;
+        const item = slot.item;
+        const old = item.group;
+        const parent = old.parent;
+        const pos = old.position.clone();
+        const quat = old.quaternion.clone();
+        parent.remove(old);
+        const g = rec.group;
+        g.name = `item:${id}`;
+        g.position.copy(pos);
+        // 程序化物件原点在底部，AI 网格原点在几何中心：抬半个高度让底部贴合
+        if (opts.yOffset !== 'center') g.position.y += rec.size[1] / 2;
+        g.quaternion.copy(quat);
+        // 个别件 AI 输出的主轴和原实现不一致（如钥匙长边在 Y 轴），补一个附加旋转
+        if (opts.rotate) {
+          const extra = new THREE.Quaternion().setFromEuler(new THREE.Euler(...opts.rotate));
+          g.quaternion.multiply(extra);
+        }
+        g.userData.target = { type: 'item', item };
+        parent.add(g);
+        item.group = g;
+        item.size = rec.size;
+        item.half = [rec.size[0] / 2, rec.size[1] / 2, rec.size[2] / 2];
+        item.mass = rec.mass;
+        item.grip = rec.grip;
+        if (rec.materialCue) item.materialCue = rec.materialCue;
+        g.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+        this.registerTargets();
+        window.__qingkong = window.__qingkong || {};
+        window.__qingkong.v2fun = window.__qingkong.v2fun || {};
+        window.__qingkong.v2fun[id] = { ok: true, tris: rec.tris, size: rec.size, maxDim };
+      }).catch((err) => {
+        console.warn(`v2fun asset ${id} unavailable`, err);
+        window.__qingkong = window.__qingkong || {};
+        window.__qingkong.v2fun = window.__qingkong.v2fun || {};
+        window.__qingkong.v2fun[id] = { ok: false, error: String(err && err.message || err) };
+      });
+    }
 
     window.addEventListener('resize', () => this.stage.resize());
     return this;
